@@ -1,6 +1,6 @@
 # Temple Archaïque
 
-NIl y a un nouveau temple sur la promenade de waukyne. En y prénétrant vous trouverez :
+Il y a un nouveau temple sur la promenade de waukyne. En y prénétrant vous trouverez :
  2 nouvelles zones accessibles : le Temple ancien et l'Espace des souvenirs.
 - 6 nouvelles cartes tirées d'Icewind Dale.
 - 4 musiques d'ambiance propres au mod.
