@@ -1,0 +1,9 @@
+IF
+Global("ktnvair","GLOBAL",3)
+Global("ktmaiha","GLOBAL",0)
+THEN
+RESPONSE #100
+CreateCreature("ktmaiha",[2290.1495],0)
+SetGlobal("ktmaiha","GLOBAL",1)
+Continue()
+END

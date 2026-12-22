@@ -1,0 +1,44 @@
+IF
+Global("ktguwen","GLOBAL",8)
+Global("ktrenwu","GLOBAL",16)
+THEN
+RESPONSE #100
+SetGlobal("ktguwen","GLOBAL",9)
+SetGlobal("ktmandy","GLOBAL",2)
+StartDialogueNoSet(Player1)
+Continue()
+END
+
+
+IF
+Global("ktrenwu","GLOBAL",20)
+Global("ktmandy","GLOBAL",2)
+THEN
+RESPONSE #100
+SetGlobal("ktmandy","GLOBAL",3)
+StartDialogueNoSet(Player1)
+Continue()
+END
+
+
+IF
+AttackedBy([GOODCUTOFF],DEFAULT)
+!Allegiance(Myself,ENEMY)
+THEN
+RESPONSE #100
+Enemy()
+Continue()
+END
+
+
+IF
+Allegiance(Myself,ENEMY)
+Global("ktshibai","GLOBAL",0)
+THEN
+RESPONSE #100
+ForceSpell("KTLAGRE",DRYAD_TELEPORT)
+SetGlobal("ktshibai","GLOBAL",1)
+Continue()
+END
+
+

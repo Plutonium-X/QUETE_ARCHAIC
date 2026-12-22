@@ -1,0 +1,47 @@
+IF
+Exists(Player1)
+Global("ktarea04","KETE04",0)
+THEN
+RESPONSE #100
+SetGlobal("ktarea04","KETE04",1)
+Explore()
+END
+
+IF
+Exists(Player1)
+Global("ktarea04","KETE04",1)
+NumDead("ktyiny2",4)
+THEN
+RESPONSE #100
+SetGlobal("ktarea04","KETE04",2)
+SetGlobal("ktrenwu","GLOBAL",14)
+TriggerActivation("Tokt06",TRUE)
+GiveItemCreate("ktqife1",Player1,1,0,0)
+DisplayStringHead(Player1,@129)
+Continue()
+END
+
+IF
+Exists(Player1)
+Global("ktmandy","GLOBAL",9)
+THEN
+RESPONSE #100
+SetGlobal("ktmandy","GLOBAL",10)
+SetGlobal("ktrenwu","GLOBAL",22)
+AddJournalEntry(@10053,QUEST)
+TriggerActivation("Tokt06",FALSE)
+Continue()
+END
+
+IF
+Exists(Player1)
+CombatCounter(0)
+Global("ktmandy","GLOBAL",15)
+THEN
+RESPONSE #100
+ClearAllActions()
+StartCutSceneMode()
+StartCutScene("KTCUTB7")
+SetGlobal("ktmandy","GLOBAL",16)
+Continue()
+END

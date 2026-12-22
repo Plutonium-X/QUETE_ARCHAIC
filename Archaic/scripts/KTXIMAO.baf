@@ -1,0 +1,25 @@
+IF
+Contains("ktmaoli","Table")
+Global("ktmaomi","GLOBAL",1)
+THEN
+RESPONSE #100
+Wait(1)
+StartCutSceneMode()
+FadeToColor([30.0],0)
+Wait(2)
+DestroyItem("ktmaoli")
+MoveViewPoint([1746.850],INSTANT)
+CreateCreature("ktmaoer",[1863.821],5)
+ActionOverride(Player1,JumpToPoint([1765.830]))
+ActionOverride(Player2,JumpToPoint([1599.1045]))
+ActionOverride(Player3,JumpToPoint([1627.1060]))
+ActionOverride(Player4,JumpToPoint([1655.1075]))
+ActionOverride(Player5,JumpToPoint([1590.1076]))
+ActionOverride(Player6,JumpToPoint([1617.1089]))
+Wait(1)
+FadeFromColor([30.0],0)
+Wait(1)
+SetGlobal("ktmaomi","GLOBAL",2)
+MultiPlayerSync()
+ActionOverride("ktmaoer",StartDialogueNoSet(Player1))
+END

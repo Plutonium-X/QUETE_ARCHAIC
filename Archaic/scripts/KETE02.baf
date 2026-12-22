@@ -1,0 +1,50 @@
+IF
+Exists(Player1)
+Global("ktarea02","KETE02",0)
+THEN
+RESPONSE #100
+SetGlobal("ktarea02","KETE02",1)
+TriggerActivation("Tokt03",FALSE)
+TriggerActivation("Tt03if",TRUE)
+DisplayStringHead(Player1,@120)
+CreateCreature("ktblock",[664.356],0)
+CreateCreature("ktlagre",[835.459],5)
+Explore()
+Continue()
+END
+
+IF
+Exists(Player1)
+NumDead("ktyinyi",5)
+//NumDead("shadfi01",5)
+Global("ktarea02","KETE02",1)
+THEN
+RESPONSE #100
+SetGlobal("ktarea02","KETE02",2)
+SetGlobal("ktrenwu","GLOBAL",10)
+GiveItemCreate("ktanfe1",Player1,1,0,0)
+DisplayStringHead(Player1,@122)
+Continue()
+END
+
+IF
+Exists(Player1)
+NumDead("ktnaba1",1)
+NumDead("ktnaba2",1)
+Global("ktdachui","GLOBAL",4)
+THEN
+RESPONSE #100
+SetGlobal("ktdachui","GLOBAL",5)
+Continue()
+END
+
+IF
+Exists(Player1)
+Global("ktrenwu","GLOBAL",19)
+THEN
+RESPONSE #100
+SetGlobal("ktrenwu","GLOBAL",20)
+TriggerActivation("Tokt03",TRUE)
+TriggerActivation("Tt03if",FALSE)
+Continue()
+END

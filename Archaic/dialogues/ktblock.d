@@ -1,0 +1,760 @@
+BEGIN KTBLOCK
+
+CHAIN IF~Global("ktarea01","KETE01",3)
+Global("ktrenwu","GLOBAL",0)~THEN KTBLOCK BK0
+	@0
+	END
+	IF ~~ THEN REPLY @1 GOTO BK1
+	IF ~~ THEN REPLY @2 GOTO BK2	
+	IF ~~ THEN REPLY @3 GOTO BK3	
+	IF ~~ THEN REPLY @24 GOTO BK4	
+	
+CHAIN KTBLOCK BK2
+	@4
+	=@5
+	END
+	IF ~~ THEN REPLY @6 GOTO BK2.1		
+	
+CHAIN KTBLOCK BK2.1
+	@7
+	=@8
+	END
+	IF ~~ THEN REPLY @9 GOTO BK2.2			
+	
+CHAIN KTBLOCK BK2.2	
+	@10
+	END	
+	IF ~~ THEN REPLY @11 GOTO BK2.3	
+	
+CHAIN KTBLOCK BK2.3	
+	@12
+	=@13
+	END		
+	IF ~~ THEN 
+EXIT
+
+CHAIN KTBLOCK BK3
+	@14
+	END	
+	IF ~~ THEN REPLY @15 GOTO BK3.1	
+	IF ~~ THEN REPLY @16 GOTO BK3.2	
+	
+CHAIN KTBLOCK BK3.1
+	@17
+	END	
+	IF ~~ THEN REPLY @18 GOTO BK3.3
+	
+CHAIN KTBLOCK BK3.3
+	@19
+	== KTLAGRE @20
+	== KTBLOCK @21
+	END		
+	IF ~~ THEN 
+EXIT	
+	
+CHAIN KTBLOCK BK3.2	
+	@22
+	=@23
+	END	
+	IF ~~ THEN REPLY @18 GOTO BK3.3
+	
+CHAIN KTBLOCK BK4	
+	@25
+	== KTBLOCK @26
+	== KTLAGRE @27	
+	END		
+	IF ~~ THEN 
+EXIT		
+	
+CHAIN KTBLOCK BK1
+	@28
+	END
+	IF ~~ THEN REPLY @29 GOTO BK1.1
+	IF ~~ THEN REPLY @30 GOTO BK1.1
+
+CHAIN KTBLOCK BK1.1
+	@31
+	== KTLAGRE @32
+	== KTBLOCK @33 
+	== KTBLOCK @34
+	== KTBLOCK @35
+	== KTBLOCK @36
+	== KTLAGRE @37
+	== KTBLOCK @38
+	END	
+	IF ~~ THEN REPLY @39 GOTO BK1.2
+
+CHAIN KTBLOCK BK1.2
+	@40
+	END	
+	IF ~~ THEN REPLY @41 GOTO BK1.3
+	IF ~~ THEN REPLY @42 GOTO BK1.4
+	IF ~~ THEN REPLY @43 GOTO BK1.5
+
+CHAIN KTBLOCK BK1.4
+	@44
+	END
+	IF ~~ THEN REPLY @45 GOTO BK1.3
+	IF ~~ THEN REPLY @43 GOTO BK1.5
+
+CHAIN KTBLOCK BK1.5
+	@46
+	END
+	IF ~~ THEN 
+	DO ~SetGlobal("ktrenwu","GLOBAL",1)~
+EXIT
+
+CHAIN KTBLOCK BK1.3
+	@47
+	=@48
+	END
+	IF ~~ THEN 
+	DO ~SetGlobal("ktrenwu","GLOBAL",2)
+		AddJournalEntry(@10000,QUEST)~
+EXIT
+
+CHAIN IF~Global("ktrenwu","GLOBAL",1)~THEN KTBLOCK BK5
+	@49
+	END
+	IF ~~ THEN REPLY @50 GOTO BK1.3
+	IF ~~ THEN REPLY @51 GOTO BK1.5 
+	IF ~~ THEN REPLY @2 GOTO BK2	
+	IF ~~ THEN REPLY @3 GOTO BK3	
+	IF ~~ THEN REPLY @24 GOTO BK4
+
+CHAIN IF~OR(2) Global("ktrenwu","GLOBAL",2) Global("ktrenwu","GLOBAL",3)~THEN KTBLOCK BK6
+	@52
+	END
+	IF ~~ THEN REPLY @53 GOTO BK6.1
+	IF ~~ THEN REPLY @2 GOTO BK2	
+	IF ~~ THEN REPLY @3 GOTO BK3	
+	IF ~~ THEN REPLY @24 GOTO BK4	
+	IF ~Global("ktsiwang","GLOBAL",1)~ THEN REPLY @276 GOTO DR1
+		
+CHAIN KTBLOCK BK6.1
+	@48
+	END
+	IF ~~ THEN 	
+EXIT	
+	
+CHAIN IF~Global("ktrenwu","GLOBAL",4)~THEN KTBLOCK BK7
+	@54
+	END
+	IF ~PartyHasItem("ktqugan")~ THEN REPLY @55 GOTO BK7.1
+	IF ~~ THEN REPLY @2 GOTO BK2	
+	IF ~~ THEN REPLY @3 GOTO BK3	
+	IF ~~ THEN REPLY @24 GOTO BK4	
+	
+CHAIN KTBLOCK BK7.1
+	@56
+	=@57
+	END
+	IF ~~ THEN REPLY @58 GOTO BK8
+	
+CHAIN KTBLOCK BK8	
+	@59
+	END
+	IF ~~ THEN REPLY @60 GOTO BK9	
+	
+CHAIN KTBLOCK BK9	
+	@61
+	END
+	IF ~~ THEN REPLY @62 EXTERN KTLAGRE BK10
+	
+CHAIN KTLAGRE BK10	
+	@63
+	== KTBLOCK @64
+	END
+	IF ~~ THEN REPLY @65 EXTERN KTBLOCK BK11	
+	
+CHAIN KTBLOCK BK11	
+	@66
+	=@67
+	END
+	IF ~~ THEN 	
+	DO ~TakePartyItemNum("ktqugan",1)
+		DestroyItem("ktqugan") 
+		EraseJournalEntry(@10000)
+		EraseJournalEntry(@10001)
+		EraseJournalEntry(@10002)
+		AddJournalEntry(@10003,QUEST_DONE)
+		AddExperienceParty(8000)
+		GiveGoldForce(1000)
+		SetGlobal("ktrenwu","GLOBAL",5)~ 
+EXIT
+	
+CHAIN IF~Global("ktrenwu","GLOBAL",5)~THEN KTBLOCK BK12
+	@68
+	END
+	IF ~~ THEN REPLY @69 GOTO BK13	
+	
+CHAIN KTBLOCK BK13
+	@70
+	END
+	IF ~~ THEN REPLY @71 GOTO BK14.1
+
+CHAIN KTBLOCK BK14.1
+	@84
+	END
+	IF ~~ THEN REPLY @85 GOTO BK14.11
+	IF ~~ THEN REPLY @86 GOTO BK14.12
+	
+CHAIN KTBLOCK BK14.12	
+	@87
+	END
+	IF ~~ THEN 
+EXIT	
+	
+CHAIN KTBLOCK BK14.11
+	@72
+	=@73
+	END
+	IF ~~ THEN REPLY @74 GOTO BK15
+	
+CHAIN KTBLOCK BK15
+	@75
+	=@76
+	=@77
+	END
+	IF ~~ THEN REPLY @78 GOTO BK16
+	
+CHAIN KTBLOCK BK16
+	@79
+	=@80
+	END
+	IF ~~ THEN REPLY @81 GOTO BK17	
+	
+CHAIN KTBLOCK BK17
+	@82
+	=@83
+	END
+	IF ~~ THEN REPLY @88 GOTO BK18	
+	
+CHAIN KTBLOCK BK18	
+	@89
+	=@90
+	END
+	IF ~~ THEN REPLY @91 GOTO BK19		
+	IF ~~ THEN REPLY @92 GOTO BK19	
+	IF ~~ THEN REPLY @93 GOTO BK19		
+	
+CHAIN KTBLOCK BK19
+	@94
+	=@95
+	END
+	IF ~~ THEN REPLY @96 GOTO BK20 	
+	
+CHAIN KTBLOCK BK20	
+	@97
+	=@98
+	END
+	IF ~~ THEN REPLY @99 GOTO BK21	
+	
+CHAIN KTBLOCK BK21	
+	@100
+	=@101
+	END
+	IF ~~ THEN REPLY @102 GOTO BK22	
+	
+CHAIN KTBLOCK BK22
+	@103
+	=@104
+	=@105	
+	END
+	IF ~~ THEN 
+	DO ~SetGlobal("ktrenwu","GLOBAL",6)
+		SetGlobal("ktarea01","KETE01",4)~
+EXIT	
+	
+CHAIN IF~Global("ktrenwu","GLOBAL",6)~THEN KTBLOCK BK23
+	@106
+	END
+	IF ~~ THEN REPLY @107 GOTO BK24
+	IF ~~ THEN REPLY @108 GOTO BK25	
+	IF ~Global("ktyinjiu","GLOBAL",0)~ THEN REPLY @109 GOTO BK26
+	IF ~OR(3) Global("ktyinjiu","GLOBAL",1) Global("ktyinjiu","GLOBAL",2) Global("ktyinjiu","GLOBAL",3)~ THEN REPLY @122 GOTO BK29
+	IF ~PartyHasItem("ktjiupi") Global("ktyinjiu","GLOBAL",3)~ THEN REPLY @126 GOTO BK30
+	
+CHAIN KTBLOCK BK24
+	@110
+	=@111
+	END
+	IF ~~ THEN REPLY @112 GOTO BK24.1 	
+	
+CHAIN KTBLOCK BK24.1
+	@113
+	END
+	IF ~~ THEN 
+EXIT	
+	
+CHAIN KTBLOCK BK25	
+	@114
+	=@115
+	END
+	IF ~~ THEN 
+EXIT	
+	
+CHAIN KTBLOCK BK26
+	@116
+	END
+	IF ~~ THEN REPLY @117 GOTO BK27 	
+	
+CHAIN KTBLOCK BK27
+	@118
+	== KTLAGRE @124
+	== KTBLOCK @125
+	END
+	IF ~~ THEN REPLY @119 GOTO BK28
+	IF ~~ THEN REPLY @120 GOTO BK29
+	
+CHAIN KTBLOCK BK28	
+	@121
+	END
+	IF ~~ THEN 	
+	DO ~SetGlobal("ktyinjiu","GLOBAL",1)
+		AddJournalEntry(@10005,QUEST)~
+EXIT	
+	
+CHAIN KTBLOCK BK29	
+	@123
+	END
+	IF ~~ THEN 
+EXIT	
+	
+CHAIN KTBLOCK BK30	
+	@127
+	=@128
+	=@129
+	END
+	IF ~~ THEN REPLY @130 GOTO BK31	
+	IF ~~ THEN REPLY @131 GOTO BK31		
+	
+CHAIN KTBLOCK BK31
+	@132
+	=@133
+	END
+	IF ~~ THEN 
+	DO ~SetGlobal("ktyinjiu","GLOBAL",4)
+		TakePartyItemNum("ktjiupi",1)
+		DestroyItem("ktjiupi") 
+		GiveItemCreate("ktdunpa",Player1,1,0,0)
+		AddExperienceParty(6000)
+		EraseJournalEntry(@10005)		
+		AddJournalEntry(@10007,QUEST_DONE)~
+EXIT
+	
+CHAIN IF~OR(2) Global("ktrenwu","GLOBAL",7) Global("ktrenwu","GLOBAL",8)~THEN KTBLOCK NB0
+	@134
+	END
+	IF ~~ THEN REPLY @135 GOTO NB1	
+	IF ~~ THEN REPLY @136 GOTO NB2		
+	IF ~~ THEN REPLY @137 GOTO NB3	
+	
+CHAIN KTBLOCK NB1
+	@138
+	=@139
+	END
+	IF ~~ THEN REPLY @140 GOTO NB1.1		
+	
+CHAIN KTBLOCK NB1.1	
+	@141
+	=@142
+	END
+	IF ~~ THEN REPLY @143 GOTO NB1.2
+	
+CHAIN KTBLOCK NB1.2	
+	@144
+	END
+	IF ~~ THEN 
+EXIT
+
+CHAIN KTBLOCK NB2
+	@145
+	END
+	IF ~~ THEN REPLY @146 GOTO NB2.1
+
+CHAIN KTBLOCK NB2.1
+	@147
+	=@148
+	=@149
+	END
+	IF ~~ THEN REPLY @150 GOTO NB2.2 
+
+CHAIN KTBLOCK NB2.2
+	@151
+	== KTLAGRE @152
+	END
+	IF ~~ THEN 
+EXIT
+
+CHAIN KTBLOCK NB3
+	@153
+	=@154
+	END
+	IF ~~ THEN REPLY @155 GOTO NB3.1
+
+CHAIN KTBLOCK NB3.1
+	@156
+	=@157
+	END
+	IF ~~ THEN 
+EXIT	
+	
+CHAIN IF~Global("ktrenwu","GLOBAL",10)~THEN KTBLOCK NB4
+	@158
+	=@159
+	END
+	IF ~~ THEN REPLY @135 GOTO NB1	
+	IF ~~ THEN REPLY @136 GOTO NB2		
+	IF ~~ THEN REPLY @137 GOTO NB3	
+	IF ~~ THEN REPLY @160 GOTO NB5		
+
+CHAIN KTBLOCK NB5
+	@161
+	END
+	IF ~~ THEN REPLY @162 GOTO NB5.1 	
+	
+CHAIN KTBLOCK NB5.1
+	@163
+	=@164
+	END
+	IF ~~ THEN 
+EXIT	
+	
+CHAIN IF~Global("ktrenwu","GLOBAL",11)~THEN KTBLOCK NB6
+	@158
+	=@165
+	END
+	IF ~~ THEN REPLY @135 GOTO NB1	
+	IF ~~ THEN REPLY @136 GOTO NB2		
+	IF ~~ THEN REPLY @137 GOTO NB3	
+	IF ~~ THEN REPLY @166 GOTO NB7	
+
+CHAIN KTBLOCK NB7
+	@167
+	END
+	IF ~~ THEN REPLY @168 GOTO NB7.1
+
+CHAIN KTBLOCK NB7.1
+	@169
+	=@170
+	END
+	IF ~~ THEN 
+EXIT
+
+CHAIN IF~Global("ktrenwu","GLOBAL",13)~THEN KTBLOCK NB8
+	@171
+	END
+	IF ~Global("ktdachui","GLOBAL",1) PartyHasItem("ktdingg")~ THEN REPLY @280 GOTO CZ1	
+	IF ~Global("ktdachui","GLOBAL",3) PartyHasItem("ktdingg")~ THEN REPLY @291 GOTO CZ3
+	IF ~Global("ktdachui","GLOBAL",5) PartyHasItem("ktdingg")~ THEN REPLY @297 GOTO CZ4
+	IF ~~ THEN REPLY @172 GOTO NB8.1
+	IF ~~ THEN REPLY @183 GOTO NB8.2	
+	IF ~GlobalLT("ktyongren","GLOBAL",4)~ THEN REPLY @179 GOTO NB8.3
+	IF ~Global("ktyongren","GLOBAL",2)~ THEN REPLY @188 GOTO NB8.4	
+	IF ~OR(3) Global("ktyongren","GLOBAL",4) Global("ktyongren","GLOBAL",5) Global("ktyongren","GLOBAL",6)~ THEN REPLY @196 GOTO NB8.5	
+	IF ~Global("ktanhao","GLOBAL",4)~ THEN REPLY @209 GOTO XB1
+	
+CHAIN KTBLOCK NB8.1
+	@173
+	== KTLAGRE @174
+	== KTBLOCK @175
+	== KTLAGRE @176
+	== KTLAGRE @177
+	== KTBLOCK @178
+	END
+	IF ~~ THEN 
+EXIT
+
+CHAIN KTBLOCK NB8.3
+	@180
+	=@181
+	=@182
+	END
+	IF ~~ THEN 
+EXIT
+
+CHAIN KTBLOCK NB8.2
+	@184
+	END
+	IF ~~ THEN REPLY @185 GOTO NB8.21 
+	
+CHAIN KTBLOCK NB8.21
+	@186
+	=@187
+	END
+	IF ~~ THEN
+EXIT	
+	
+CHAIN KTBLOCK NB8.4	
+	@189
+	=@190
+	END
+	IF ~~ THEN REPLY @191 GOTO NB8.41	
+	
+CHAIN KTBLOCK NB8.41
+	@192
+	END
+	IF ~~ THEN REPLY @193 GOTO NB8.42
+	
+CHAIN KTBLOCK NB8.42	
+	@194
+	=@195
+	END
+	IF ~~ THEN 
+	DO ~SetGlobal("ktyongren","GLOBAL",3)
+		CreateCreature("ktyongr",[441.998],8)
+		StartCutSceneMode()
+		StartCutScene("KTCUTA8")~	
+EXIT
+	
+CHAIN KTBLOCK NB8.5
+	@197
+	END
+	IF ~~ THEN REPLY @198 GOTO NB8.51
+
+CHAIN KTBLOCK NB8.51
+	@199
+	=@200
+	=@201
+	END
+	IF ~Global("ktyongren","GLOBAL",4)~ THEN REPLY @202 GOTO NB8.511	
+	IF ~Global("ktyongren","GLOBAL",5)~ THEN REPLY @202 GOTO NB8.512	
+	IF ~Global("ktyongren","GLOBAL",6)~ THEN REPLY @204 GOTO NB8.513
+
+CHAIN KTBLOCK NB8.511
+	@205
+	END
+	IF ~~ THEN 
+EXIT
+
+CHAIN KTBLOCK NB8.512
+	@206
+	END
+	IF ~~ THEN 
+EXIT
+
+CHAIN KTBLOCK NB8.513
+	@207
+	=@208
+	END
+	IF ~~ THEN 
+EXIT
+
+CHAIN KTBLOCK XB1
+	@210
+	END
+	IF ~~ THEN REPLY @211 GOTO XB2
+
+CHAIN KTBLOCK XB2
+	@212
+	END
+	IF ~~ THEN REPLY @213 GOTO XB3
+
+CHAIN KTBLOCK XB3	
+	@214
+	== KTBLOCK @215
+	== KTBLOCK @216
+	== KTLAGRE @217
+	== KTBLOCK @218
+	== KTLAGRE @219
+	== KTBLOCK @220
+	END
+	IF ~~ THEN REPLY @221 GOTO XB4 
+
+CHAIN KTBLOCK XB4
+	@222
+	END
+	IF ~~ THEN REPLY @223 GOTO XB5 
+
+CHAIN KTBLOCK XB5
+	@224
+	=@225
+	=@226
+	=@227
+	=@228
+	END
+	IF ~~ THEN 
+	DO ~SetGlobal("ktanhao","GLOBAL",5)
+		GiveItemCreate("kthuixn",Player1,1,0,0)~
+EXIT		
+
+CHAIN IF~Global("ktrenwu","GLOBAL",18)~THEN KTBLOCK XB6
+	@229
+	=@230
+	END
+	IF ~~ THEN REPLY @231 GOTO XB7  
+
+CHAIN KTBLOCK XB7
+	@232
+	== KTLAGRE @233
+	== KTBLOCK @234
+	== KTLAGRE @235
+	== KTBLOCK @236
+	== KTLAGRE @237
+	END
+	IF ~~ THEN REPLY @238 EXTERN KTLAGRE XB8
+
+CHAIN KTLAGRE XB8
+	@239
+	== KTLAGRE @240
+	== KTLAGRE @241
+	== KTBLOCK @242
+	END
+	IF ~~ THEN 
+	DO ~SetGlobal("ktrenwu","GLOBAL",19)
+		EraseJournalEntry(@10009)	
+		EraseJournalEntry(@10010)	
+		EraseJournalEntry(@10011)	
+		EraseJournalEntry(@10020)	
+		EraseJournalEntry(@10039)	
+		EraseJournalEntry(@10042)	
+		EraseJournalEntry(@10043)	
+		EraseJournalEntry(@10044)	
+		EraseJournalEntry(@10045)	
+		EraseJournalEntry(@10046)	
+		EraseJournalEntry(@10047)	
+		EraseJournalEntry(@10048)	
+		EraseJournalEntry(@10049)	
+		EraseJournalEntry(@10050)	
+		AddJournalEntry(@10051,QUEST_DONE)	
+		AddExperienceParty(8000)
+		ActionOverride("ktlagre",MoveToPointNoInterrupt([660.800]))
+		ActionOverride("ktlagre",DestroySelf())
+		ActionOverride("ktblock",MoveToPointNoInterrupt([660.800]))
+		ActionOverride("ktblock",DestroySelf())	~	
+EXIT	
+	
+CHAIN IF~Global("ktrenwu","GLOBAL",21)~THEN KTBLOCK XB10
+	@243	
+	=@244
+	=@245
+	END
+	IF ~~ THEN REPLY @246 GOTO XB11 
+	
+CHAIN KTBLOCK XB11	
+	@247
+	=@248
+	END
+	IF ~~ THEN 	
+EXIT	
+
+CHAIN IF~Global("ktrenwu","GLOBAL",25)~THEN KTBLOCK XB12	
+	@249
+	== KTBLOCK @250
+	== KTLAGRE @251
+	== KTLAGRE @252
+	== KTBLOCK @253		
+	== KTLAGRE @254	
+	END
+	IF ~~ THEN REPLY @255 EXTERN KTLAGRE XB13 	
+	IF ~~ THEN REPLY @256 EXTERN KTLAGRE XB13 	
+
+CHAIN KTLAGRE XB13		
+	@257
+	== KTBLOCK @258	
+	END
+	IF ~~ THEN REPLY @259 EXTERN KTBLOCK XB14	
+
+CHAIN KTBLOCK XB14		
+	@260
+	END
+	IF ~~ THEN REPLY @261 EXTERN KTLAGRE XB15 
+
+CHAIN KTLAGRE XB15			
+	@262
+	== KTBLOCK @263	
+	== KTLAGRE @264
+	== KTBLOCK @265
+	== KTLAGRE @266
+	END
+	IF ~~ THEN REPLY @267 GOTO XB16 
+
+CHAIN KTLAGRE XB16	
+	@268
+	== KTBLOCK @269
+	== KTLAGRE @270	
+	== KTBLOCK @271	
+	END
+	IF ~~ THEN REPLY @272 GOTO XB17 
+
+CHAIN KTLAGRE XB17	
+	@273
+	=@274
+	=@275
+	END
+	IF ~~ THEN
+	DO ~SetGlobal("ktrenwu","GLOBAL",26)
+		SetGlobal("ktyongren","GLOBAL",10)
+		AddExperienceParty(10000)
+		EraseJournalEntry(@10052)			
+		EraseJournalEntry(@10053)			
+		AddJournalEntry(@10054,QUEST_DONE)
+		ActionOverride("KTMANDS",SetInterrupt(FALSE))
+		ActionOverride("KTBLOCK",SetInterrupt(FALSE))
+		ActionOverride("KTLAGRE",SetInterrupt(FALSE))		
+		ActionOverride("KTMANDS",ForceSpell(Myself,DRYAD_TELEPORT)) 
+		ActionOverride("KTBLOCK",ForceSpell(Myself,DRYAD_TELEPORT))
+		ActionOverride("KTLAGRE",ForceSpell(Myself,DRYAD_TELEPORT))~
+EXIT
+
+CHAIN KTBLOCK DR1
+	@278
+	=@279
+	END
+	IF ~~ THEN	
+	DO ~SetGlobal("ktsiwang","GLOBAL",2)	
+		ChangeEnemyAlly("ktblock",ENEMY)
+		ChangeEnemyAlly("ktlagre",ENEMY)~
+EXIT
+	
+CHAIN KTBLOCK CZ1
+	@281
+	=@282
+	=@283
+	END
+	IF ~~ THEN REPLY @284 GOTO CZ2
+	IF ~~ THEN REPLY @285 GOTO CZ2
+
+CHAIN KTBLOCK CZ2		
+	@286
+	== KTBLOCK @287
+	== KTLAGRE @288
+	== KTLAGRE @289
+	== KTBLOCK @290
+	END
+	IF ~~ THEN 
+	DO ~SetGlobal("ktdachui","GLOBAL",2)
+		AddJournalEntry(@10057,QUEST)~
+EXIT
+
+CHAIN KTBLOCK CZ3		
+	@292
+	=@295
+	=@296
+	END
+	IF ~~ THEN 		
+	DO ~SetGlobal("ktdachui","GLOBAL",4)	
+		CreateCreatureObjectEffect("ktnaba1","",Player1)
+		CreateCreatureObjectEffect("ktnaba2","",Player1)
+		CreateVisualEffectObject("SPROTECT","ktnaba1")
+		CreateVisualEffectObject("SPROTECT","ktnaba2")~
+EXIT
+	
+CHAIN KTBLOCK CZ4	
+	@298
+	=@293
+	=@294
+	END
+	IF ~~ THEN 	
+	DO ~SetGlobal("ktdachui","GLOBAL",6)
+		TakePartyItemNum("ktdingg",1)
+		DestroyItem("ktdingg") 
+		GiveItemCreate("ktdingc",Player1,1,0,0)	
+		AddExperienceParty(3000)
+		EraseJournalEntry(@10056)	
+		EraseJournalEntry(@10057)
+		EraseJournalEntry(@10058)
+		AddJournalEntry(@10059,QUEST_DONE)~
+EXIT	
+	

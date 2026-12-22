@@ -1,0 +1,21 @@
+IF
+True()
+THEN
+RESPONSE #100
+CutSceneId(Player1)
+Wait(1)
+DisplayStringHead("ktguwen",@131)
+Wait(1)
+CreateVisualEffectObject("SPROTECT","ktguwen")
+SmallWait(20)
+ActionOverride("ktguwen",DestroySelf())
+SmallWait(4)
+CreateCreature("ktguwe1",[765.1256],0)
+Wait(1)
+ActionOverride("ktguwe1",ReallyForceSpell("ktguwe1",WIZARD_MANTLE))
+ActionOverride("ktguwe1",ReallyForceSpell("ktguwe1",WIZARD_HASTE))
+ActionOverride("ktguwe1",ReallyForceSpell("ktguwe1",CLERIC_REGENERATE))
+Wait(1)
+MultiPlayerSync()
+EndCutSceneMode()
+END      

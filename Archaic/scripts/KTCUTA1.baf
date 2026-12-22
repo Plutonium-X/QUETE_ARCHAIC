@@ -1,0 +1,13 @@
+IF
+True()
+THEN
+RESPONSE #100
+CutSceneId(Player1)
+Wait(1)
+ActionOverride("ktmandy",Face(6))
+CreateVisualEffect("SPRAISED",[322.286])
+Wait(4)
+CreateCreature("ktjifus",[322.286],14)
+Wait(1)
+ActionOverride("ktjifus",StartDialogueNoSet(Player1))
+END      

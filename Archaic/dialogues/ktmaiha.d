@@ -1,0 +1,134 @@
+EXTEND_BOTTOM WILMAT 0
+IF ~Global("ktdachui","GLOBAL",2) PartyHasItem("ktdingg")~ THEN REPLY @29 GOTO YM1
+END
+
+CHAIN WILMAT YM1
+	@30
+	=@31
+	END
+	IF ~~ THEN REPLY @32 GOTO YM2 	
+
+CHAIN WILMAT YM2	
+	@33
+	=@34
+	=@35
+	END
+	IF ~~ THEN 	
+	DO ~AddJournalEntry(@10058,QUEST)
+	SetGlobal("ktdachui","GLOBAL",3)
+	ActionOverride("WILMAT",ForceSpell("WILMAT",CLERIC_LESSER_RESTORATION))~
+EXIT
+
+
+EXTEND_BOTTOM SLILMAT 0
+IF ~Global("ktdachui","GLOBAL",2) PartyHasItem("ktdingg")~ THEN REPLY @29 GOTO SM1
+END
+
+CHAIN SLILMAT SM1
+	@30
+	=@31
+	END
+	IF ~~ THEN REPLY @32 GOTO SM2 	
+
+CHAIN SLILMAT SM2	
+	@33
+	=@34
+	=@35
+	END
+	IF ~~ THEN 	
+	DO ~AddJournalEntry(@10058,QUEST)
+	SetGlobal("ktdachui","GLOBAL",3)
+	ActionOverride("SLILMAT",ForceSpell("SLILMAT",CLERIC_LESSER_RESTORATION))~
+EXIT
+
+
+BEGIN KTMAIHA
+
+CHAIN IF~Global("ktmaiha","GLOBAL",1)~THEN KTMAIHA MH0
+	@0
+	END
+	IF ~~ THEN REPLY @1 GOTO MH1
+
+CHAIN KTMAIHA MH1
+	@2
+	=@3
+	END
+	IF ~~ THEN REPLY @4 GOTO MH2	
+	
+CHAIN KTMAIHA MH2
+	@5
+	END
+	IF ~~ THEN REPLY @6 GOTO MH3	 	
+	IF ~~ THEN REPLY @7 GOTO MH4		
+
+CHAIN KTMAIHA MH3	
+	@8
+	END
+	IF ~~ THEN REPLY @9 GOTO MH3.1	 	 	
+	IF ~~ THEN REPLY @10 GOTO MH3.2	
+
+CHAIN KTMAIHA MH3.1
+	@11
+	=@12
+	END
+	IF ~~ THEN REPLY @13 GOTO MH3.11	 	  	
+
+CHAIN KTMAIHA MH3.11	
+	@14
+	=@15
+	END
+	IF ~~ THEN REPLY @16 GOTO MH3.12	 	
+
+CHAIN KTMAIHA MH3.12	
+	@17
+	=@18
+	END
+	IF ~~ THEN 
+	DO ~SetGlobal("ktmaiha","GLOBAL",2)
+		AddJournalEntry(@10037,QUEST)
+		GiveItemCreate("ktrose1",Player1,1,0,0)		
+		EscapeArea()~
+EXIT	
+
+CHAIN KTMAIHA MH3.2
+	@19
+	END
+	IF ~~ THEN REPLY @13 GOTO MH3.11		
+
+CHAIN KTMAIHA MH4	
+	@20
+	END
+	IF ~~ THEN REPLY @21 GOTO MH4.1 	
+
+CHAIN KTMAIHA MH4.1
+	@22
+	=@23
+	END
+	IF ~~ THEN REPLY @24 GOTO MH4.2 	 	
+	IF ~PartyGoldGT(199)~ THEN REPLY @25 GOTO MH4.3 	
+
+CHAIN KTMAIHA MH4.2	
+	@26
+	=@19
+	END
+	IF ~~ THEN REPLY @13 GOTO MH3.11	
+
+CHAIN KTMAIHA MH4.3	
+	@27
+	=@17
+	=@28
+	END
+	IF ~~ THEN 
+	DO ~SetGlobal("ktmaiha","GLOBAL",2)
+		AddJournalEntry(@10037,QUEST)
+		GiveItemCreate("ktrose2",Player1,1,0,0)	
+		TakePartyGold(200)			
+		EscapeArea()~
+EXIT		
+
+CHAIN IF~Global("ktmaiha","GLOBAL",4)~THEN KTMAIHA XH0	
+	@36
+	END
+	IF ~~ THEN 	
+EXIT	
+	

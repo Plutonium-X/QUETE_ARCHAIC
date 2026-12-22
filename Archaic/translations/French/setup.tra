@@ -1,0 +1,339 @@
+@0    =~Le Temple ancien~
+@1    =~Block~
+@2    =~Mandy~
+@3    =~Lagrigi, le guide~
+@4    =~Bâtiment ancien~
+@5    =~Tombe de l'intendant~
+@6    =~Jeeves la liche~
+@7    =~Mandy inconscient~
+@8    =~Dao dément~
+@9    =~Démon mutant dénudé~
+@10   =~Démon d'ombre des souvenirs~
+@11   =~Oriel~
+@12   =~Lucius, le propriétaire~
+@13   =~Sac sans fond d'Oriel~
+@14   =~Andrew, le conseiller~
+@15   =~McCork~
+@16   =~Margaret~
+@17   =~Garde de la famille Saville~
+@18   =~Shawm, le cuisinier~
+@19   =~Tab~
+@20   =~Cuisine de Shawm~
+@21   =~Eau-de-vie au miel~
+@22   =~Bière brune de Keczulla~
+@23   =~Bière de la famille Saville~
+@24   =~Vin rouge sec maison de Shawm~
+@25   =~Boulettes de riz au vin fermenté~
+@26   =~Martina~
+@27   =~Sadheva~
+@28   =~Yelen, la fleuriste~
+@29   =~Démon d'ombre de la tromperie~
+@30   =~Miller, capitaine de la garde~
+@31   =~Valen~
+@32   =~Véritable forme d'Andrew~
+@33   =~Démon d'ombre spectral~
+@34   =~Mandy, céleste déchu~
+@35   =~L'hospitalité d'Oriel~
+@36   =~Démon de l'expérience douloureuse~
+@37   =~Remplacer les propriétés de Terrible Trou noir +5 par un effet déclenchant Porte d'ombre.~
+
+@99 =~Après avoir accompli toute une série de tâches, vous avez finalement atteint cet espace-temps des souvenirs. Vous entendez l'air bourdonner et voyez briller en bleu des runes magiques. Vous éprouvez la sensation que le temps lui-même s'accélère. Vous ignorez où mène le chemin devant vous, mais une lumière éclatante surgit soudain. Contrastant avec l'environnement obscur et mystérieux qui précédait, un escalier d'un vieux château semble apparaître devant vous, suspendu dans le vide, comme si l'espace lui-même était discontinu. Rassemblant votre courage, vous poussez la grande porte, prêt à entreprendre un nouveau voyage.~ [ktost3]
+@100  =~Cette carte est d'une facture remarquablement soignée. Elle représente deux châteaux entourés de montagnes et de cours d'eau, manifestement en état d'hostilité.~
+@101  =~Cette fresque s'est beaucoup détériorée. Seul l'emblème au centre reste étincelant, inspirant un sentiment de majestueuse solennité.~
+@102  =~À la différence des autres lits somptueux, celui-ci paraît simple et robuste. Il ne semble pas destiné à une occupation prolongée.~
+@103  =~Une lueur bleue émane de cette fenêtre, dont la lumière inspire une impression de solennité sacrée. L'emblème qui l'orne est délicatement sculpté.~
+@104  =~Cette bannière arbore deux motifs, l'un représentant un ruban noué sur un diamant, l'autre un solide marteau.~
+@105  =~Divers outils sont soigneusement disposés sur cette table : armes, équipements, archives et papiers sont tous soigneusement rangés par taille.~
+@106  =~C'est un tapis en peau d'ours. Bien qu'il ait visiblement un certain âge, vous percevez encore l'excellente qualité de sa fourrure.~
+@107  =~Des étincelles s'échappent des flammes chaleureuses de la cheminée. Quatre statues de servantes l'entourent, mais leur apparence est fort curieuse.~
+@108  =~Cette cage semble faite d'or pur. Elle abrite un bel oiseau, mais en le regardant attentivement, vous découvrez qu'il n'est pas vivant.~
+@109  =~D'étranges masques sont disposés sur les murs de cette pièce. Tous sont dépourvus d'expression et dégagent une atmosphère effrayante.~
+@110  =~Discret, voire quelque peu vétuste, ce trône n'en est pas moins destiné au maître des lieux.~
+@111  =~Cette cloche immense se dresse majestueusement ici. Vous tentez par tous les moyens de la faire sonner, sans le moindre résultat.~
+@112  =~Ces livres semblent n'avoir pas été ouverts depuis fort longtemps. Pourtant, sans savoir pourquoi, vous sentez qu'ils renferment des connaissances complexes.~
+@113  =~Ce vieux bureau est banal et fait de matériaux ordinaires, mais son plateau est impeccable.~
+@114  =~Au premier regard, vous croyez voir une effrayante peau humaine. En réalité, c'est simplement une doublure souple servant à la confection d'armures.~
+@115  =~Cette armoire est pleine de médailles militaires de toutes tailles, dont le nombre vous surprend.~
+@116  =~J'attends cette occasion de me venger depuis trop longtemps. Réglons tout ici et maintenant ! Meurs, Saville !~
+@117  =~Bien qu'un escalier soit clairement visible ici, la porte menant au premier étage est verrouillée. Pour l'heure, vous ne pouvez pas monter.~
+@118  =~Désolé, mais cette fois, c'est moi ton adversaire !~
+@119  =~L'escalier du deuxième étage est également verrouillé. Il semble mener aux appartements où le père de Block se repose actuellement.~
+@120  =~Vous avez enfin atteint le premier étage de ce bâtiment. Comparé au reste, cet endroit paraît encore plus ancien... voire délabré.~
+@121  =~Cela va engendrer de puissantes créatures hostiles, il nous faut les détruire au plus vite !~
+@122  =~Après que vous avez tué ces démons d'ombre des souvenirs, leurs essences s'attirent et finissent par se fondre en une pierre d'Ioun.~
+@123  =~Il y a quelqu'un ici ? Je suis spécialement venue postuler à cet emploi !~
+@124  =~Regardez ce trou ! Comment peut-on le laisser sans entretien ?~
+@125  =~Si personne ne vient bientôt, je vais partir !~
+@126  =~(Ce curieux cercle magique brille faiblement et semble dégager de l'énergie magique. Pour l'instant, vous ne pouvez rien en faire.)~
+@127  =~(Vous commencez à lire le parchemin dans le cercle magique. La faible lueur devient progressivement plus vive, et davantage de magie en émane.)~
+@128  =~Forces ténébreuses qui vous dissimulez ici, je vous ordonne de faire face au jugement de la Mort !~
+@129  =~Après que vous avez tué ces démons d'ombre de la tromperie, leurs essences s'attirent et finissent par se fondre en une pierre d'Ioun.~
+@130  =~Après que vous avez tué ces démons d'ombre spectraux, leurs essences s'attirent et finissent par se fondre en une pierre d'Ioun.~
+@131  =~Fais face au représentant du dieu de la Tromperie !~
+@132  =~Cette immense cloche commence à émettre la faible lueur magique de runes bleues. Elle peut désormais être sonnée, mais vous n'avez pas apporté le contrat et elle ne réagit pas à votre présence.~
+@133  =~Cette immense cloche commence à émettre la faible lueur magique de runes bleues, qui entrent en résonance avec le contrat que vous portez. Après avoir fait retentir la cloche avec force, vous êtes transporté à votre point de départ.~
+@134  =~Seule la tromperie est vérité !~
+@135  =~Alors, adieu, enfant de Bhaal. Mon maître et moi t'attendrons dans le domaine du dieu des Morts.~
+
+
+@1000 =~Cet arc semble provenir du vide infini, et il porte encore la souillure d'une puissante magie démoniaque. Tu ferais peut-être mieux de le laisser là où il était ! Toutefois, je peux en accroître la puissance moyennant 5 essences d'ombre, 5 essences de tromperie et 5 000 pièces d'or de main-d'œuvre.~
+@1001 =~J'ai ces matériaux sur moi. Mettons-nous au travail immédiatement.~
+@1002 =~Pas maintenant. As-tu d'autres objets à améliorer pour moi ?~
+@1003 =~Voyons voir...~
+@1004 =~Ce katana n'appartient certainement pas au plan Primaire. Son aura est trop particulière. Je sens qu'il a été formé dans un espace-temps déformé, au-delà de l'art de la forge. Mais je peux encore le renforcer. Trouve-moi 5 essences d'ombre et 5 essences de tromperie. Plus 5 000 pièces d'or de main-d'œuvre.~
+@1005 =~J'ai ce qu'il te faut. Commençons.~
+@1006 =~Pas pour l'instant. Examine mes autres objets.~
+@1007 =~Laisse-moi chercher encore...~
+@1008 =~Cette hallebarde n'appartient certainement pas au plan Primaire. Son aura est trop particulière. Je sens qu'elle a été formée dans un espace-temps déformé, au-delà de l'art de la forge. Mais je peux encore la renforcer. Trouve-moi 5 essences d'ombre et 5 essences de tromperie. Plus 5 000 pièces d'or de main-d'œuvre.~
+@1009 =~J'ai réuni les matériaux demandés. Améliore-la.~
+@1010 =~Pas pour l'instant. Examine mes autres objets.~
+@1011 =~Hum, je cherche encore...~
+@1012 =~Ce bâton est puissant, mais condensé de souvenirs douloureux et imprégné de la présence des morts-vivants. Je ne tiens pas à savoir comment tu l'as obtenu, mais ces souvenirs peuvent encore être renforcés. Avec 5 essences d'ombre, 5 essences de tromperie et 5 000 pièces d'or, il te fera te souvenir de davantage de choses.~
+@1013 =~J'ai les matériaux et l'argent, au travail !~
+@1014 =~Je ne veux pas encore le faire. Au suivant.~
+@1015 =~Comme tu voudras, je continue à fouiller...~
+@1016 =~Cette masse d'armes semble porter le poids d'une lourde mission et être bénie par Ilmater. Sais-tu qu'elle peut être encore renforcée ? Avec 5 essences spectrales et 5 000 pièces d'or, sa puissance magique pourra être grandement accrue.~
+@1017 =~J'ai réuni mes matériaux, améliore-la, je te prie.~
+@1018 =~Je ne compte pas le faire. Examine autre chose.~
+@1019 =~À ton gré, je regarde encore...~
+
+
+@10000 =~Demande d'extermination de morts-vivants
+
+Je suis entré par hasard dans un bâtiment ancien sur la Promenade de Waukyne. Un homme nommé Block m'a demandé d'aider son père, en route pour exterminer des morts-vivants au Quartier du Cimetière. Ma destination est la tombe d'un intendant, qui a été indiquée sur ma carte.~
+
+@10001 =~Demande d'extermination de morts-vivants
+
+Je suis entré dans la tombe de l'intendant et j'y ai rencontré le père de Block. Il a accepté que je l'escorte et m'a demandé d'ouvrir le cercueil de la tombe. Il semble convaincu qu'un mal immense s'y dissimule.~
+
+@10002 =~Demande d'extermination de morts-vivants
+
+Une puissante liche se cachait dans la tombe et semblait avoir connu le père de Block de son vivant. La vue de la liche l'a profondément troublé. Je lui ai demandé de partir et j'ai tué la liche. Je dois retrouver le père de Block pour achever ma mission.~
+
+@10003 =~Demande d'extermination de morts-vivants
+
+Le père de Block a finalement perdu connaissance à la sortie du Quartier du Cimetière. Je l'ai ramené auprès de son fils sur la Promenade de Waukyne et j'ai reçu ma récompense.~
+
+@10004 =~À la recherche de la vérité sur la famille Saville
+
+Après avoir écouté Block me raconter le passé tragique de sa famille, j'ai accepté une nouvelle tâche de Lagrigi, son guide. Pour rendre la mémoire à Mandy, il me faut trouver du sang de la liche Jeeves et une plume magique.~
+
+@10005 =~Un grand cru, témoin de l'amour filial
+
+J'ai promis à Block de lui apporter le vin préféré de son père, le Haut-Brion. Je peux tenter ma chance à l'auberge du Mithrest sur la Promenade de Waukyne.~
+
+@10006 =~À la recherche de la vérité sur la famille Saville
+
+Je ne pensais pas qu'il serait si difficile de me procurer une plume magique à Athkatla. Après avoir éliminé un démon coriace, j'ai enfin atteint mon objectif. Si j'ai désormais réuni tous les objets, je peux retourner voir Lagrigi, le guide.~
+
+@10007 =~Un grand cru, témoin de l'amour filial
+
+Après quelques efforts, j'ai enfin obtenu cette bouteille de grand cru. Elle est effectivement fort coûteuse. J'espère qu'elle apportera un peu de joie au père et à son fils.~
+
+@10008 =~À la recherche de la vérité sur la famille Saville
+
+Après avoir découvert le passé de la famille Saville et remis à Lagrigi les trois objets réunis, nous pouvons passer à l'étape suivante : nous attaquer réellement au problème de ce père et de son fils.~
+
+@10009 =~Reconstitution des souvenirs de Mandy
+
+Pour aider ce père et son fils à surmonter cette épreuve, il semble nécessaire de reconstituer les souvenirs de Mandy. C'est à cette fin que j'ai déployé tous mes efforts. Je dois me préparer à affronter les difficultés qui m'attendent.~
+
+@10010 =~Reconstitution des souvenirs de Mandy
+
+La combinaison du sang de liche et du contrat vierge a libéré de puissantes créatures d'ombre. Après les avoir détruites, j'ai appris que la liche était, de son vivant, l'intendant de la famille Saville. Il semble que je puisse désormais revenir dans le passé grâce à ce contrat.~
+
+@10011 =~Reconstitution des souvenirs de Mandy
+
+Le contrat m'a conduit dans un espace-temps particulier, qui semble être une matérialisation des souvenirs les plus profonds de Mandy. Ma mission consiste à découvrir ce qui s'est passé ici, sous l'identité de son intendant.~
+
+@10012 =~Une aide inattendue
+
+Block semble avoir affiché une offre d'emploi à l'auberge du Mithrest. Une dame fort bruyante est venue postuler. Je devrais monter solliciter l'avis de Block.~
+
+@10013 =~Une aide inattendue
+
+Je n'ai finalement pas accepté les services de la dame venue postuler. Elle est partie furieuse. Elle ne convenait pas à cet endroit. Désolé, ce n'est absolument pas de ma faute.~
+
+@10014 =~Une aide inattendue
+
+J'ai annoncé à cette dame qu'elle était officiellement engagée. Bien que quelque peu bruyante, elle apportera peut-être un peu de vie à ce bâtiment vétuste.~
+
+@10015 =~Tourner définitivement la page
+
+Je n'ai encore pu résister au désir de me mêler des affaires des autres. Tous les biens de la dame nouvellement engagée sont restés entre les mains de son propriétaire dans les Bidonvilles. Je dois les récupérer pour elle. Il se trouvera probablement sur le toit à ciel ouvert de la Couronne de Cuivre.~
+
+@10016 =~Tourner définitivement la page
+
+J'ai rencontré le propriétaire dont Oriel m'avait parlé. C'est certainement l'être le plus odieux que j'aie jamais rencontré. J'ai maintenant les biens d'Oriel, il est temps de les lui rendre.~
+
+@10017 =~Tourner définitivement la page
+
+J'ai rencontré le propriétaire dont Oriel m'avait parlé. C'est certainement l'être le plus odieux que j'aie jamais rencontré. Il exige une potion de maître voleur et une huile de rapidité. Seuls les dieux savent ce qu'il compte en faire.~
+
+@10018 =~Tourner définitivement la page
+
+J'ai remis au propriétaire les deux potions qu'il réclamait et récupéré les biens d'Oriel. J'espère qu'il périra en abusant de ces substances, je ne le plaindrai pas.~
+
+@10019 =~Tourner définitivement la page
+
+J'ai rendu son sac à Oriel et reçu la récompense qu'elle m'offrait. Oriel devrait maintenant pouvoir vivre paisiblement dans le bâtiment ancien.~
+
+@10020 =~Reconstitution des souvenirs de Mandy
+
+Cet espace-temps des souvenirs se situe en réalité dans le château de la famille Saville. J'y ai rencontré le conseiller Andrew. Cet arrogant personnage m'a demandé d'aller voir Mandy, qui devrait se trouver quelque part à l'étage.~
+
+@10021 =~Problèmes de ravitaillement avant la bataille
+
+Dans l'Espace des souvenirs, j'ai rencontré McCork, responsable du ravitaillement. Ce nain inquiet m'a expliqué qu'il lui manquait encore cinq cottes de mailles renforcées. Je pourrais peut-être résoudre ce problème pour lui.~
+
+@10022 =~Problèmes de ravitaillement avant la bataille
+
+J'ai apporté à McCork les cinq cottes de mailles renforcées dont il avait besoin. Le nain était véritablement stupéfait. Dans la véritable histoire, l'intendant Jeeves n'aurait assurément pas pu accomplir cela.~
+
+@10023 =~Retrouver le chat de Margaret
+
+Margaret, dans l'Espace des souvenirs, est une dame irritable. Son attitude envers Jeeves, ou plutôt envers moi, est assez insupportable. Si je retrouvais son chat égaré, cela l'apaiserait peut-être un peu.~
+
+@10024 =~Répondre aux attentes du cuisinier
+
+À cause de la guerre, le cuisinier Shawm souffre d'une pénurie d'ingrédients. Je ne peux résoudre son problème dans l'Espace des souvenirs, à moins d'y apporter des provisions du monde réel.~
+
+@10025 =~Retrouver le chat de Margaret
+
+Pour retrouver le chat, j'ai sagement demandé conseil au cuisinier. Il m'a donné une boulette de riz de sa fabrication. Il ne me reste qu'à la placer dans le placard pour que le chat se montre.~
+
+@10026 =~Retrouver le chat de Margaret
+
+J'ai enfin retrouvé le chat de cette dame. En récompense, j'ai reçu un corset de dame Margaret. Je commence à comprendre pourquoi Jeeves a dégénéré en liche après sa mort.~
+
+@10027 =~Répondre aux attentes du cuisinier
+
+La seule solution semble être de confier les achats à dame Oriel. Après avoir reçu l'argent, elle est partie aussitôt. Je devrai revenir dans une journée pour voir le résultat.~
+
+@10028 =~Répondre aux attentes du cuisinier
+
+Oriel a acheté comme promis suffisamment d'ingrédients en une journée. Je dois maintenant remettre ces provisions au cuisinier. Il est bien compliqué de devoir fournir de vrais aliments à des gens vivant dans l'Espace des souvenirs.~
+
+@10029 =~Répondre aux attentes du cuisinier
+
+Le cuisinier Shawm dispose enfin d'assez d'ingrédients pour dévoiler son talent culinaire. La nourriture est primordiale ; le moral des habitants du château sera peut-être meilleur dans les jours à venir.~
+
+@10030 =~La solution de l'archimage ?
+
+J'ai rencontré l'archimage de la famille Saville, Martina. Je dois lui trouver du parchemin utilisable pour qu'elle puisse créer des sorts. Voilà une idée intéressante.~
+
+@10031 =~La solution de l'archimage ?
+
+J'ai rapporté des parchemins en fort mauvais état d'une autre chambre. Martina a décidé de s'accommoder de ce qu'elle avait et de tenter cette composition particulière. Je devrais lui demander ce qu'il faut faire ensuite.~
+
+@10032 =~La solution de l'archimage ?
+
+Je ne m'attendais pas à ce que la méthode de Martina consiste à fabriquer un parchemin de Souhait instable. Je crains que tout ne se passe pas comme elle l'imagine. C'est encore à moi de l'utiliser dans le cercle magique à l'arrière.~
+
+@10033 =~La solution de l'archimage ?
+
+Tout s'est passé à peu près comme prévu. J'ai encore invoqué ce génie dément, mais cette fois il m'a livré des informations encore plus énigmatiques. Les perturbations de l'espace-temps sont parfois à l'origine de rencontres intéressantes.~
+
+@10034 =~L'amour d'un couple de nains
+
+Sadheva et McCork sont un couple de nains qui connaît manifestement des problèmes conjugaux. L'un des deux semble avoir oublié leur anniversaire de mariage. Je devrais trouver un moyen de les réconcilier.~
+
+@10035 =~L'amour d'un couple de nains
+
+J'ai suggéré à Sadheva de prendre l'initiative d'offrir un cadeau à son mari pour leur anniversaire de mariage. La naine semble avoir accepté, mais elle ignore où se procurer un bouquet de roses. Je pourrais peut-être l'aider.~
+
+@10036 =~L'amour d'un couple de nains
+
+J'ai demandé à Oriel où trouver un bouquet de roses, mais elle semble avoir mal compris mes intentions. Quoi qu'il en soit, elle m'a recommandé une fleuriste dans le Quartier du Gouvernement. Je devrais aller la voir.~
+
+@10037 =~L'amour d'un couple de nains
+
+J'ai trouvé Yelen dans le Quartier du Gouvernement et lui ai acheté un bouquet. Bien que toute la transaction m'ait semblé peu naturelle, j'ai atteint mon objectif. Il est temps de retourner voir les deux nains.~
+
+@10038 =~L'amour d'un couple de nains
+
+Ma suggestion était judicieuse : un simple bouquet de fleurs a suffi à réconcilier le couple de nains. À les voir s'aimer ainsi, je souhaite seulement qu'ils sortent indemnes de la bataille.~
+
+@10039 =~Reconstitution des souvenirs de Mandy
+
+J'ai trouvé un étrange journal dans l'Espace des souvenirs. Après que Lagrigi l'a déchiffré, il nous a révélé cette information cruciale : « Seule la tromperie est vérité ». Peut-être devrais-je prononcer cette phrase au moment opportun ?~
+
+@10040 =~Les ambitions du capitaine de la garde
+
+Le capitaine de la garde dans l'Espace des souvenirs aspire à accomplir de grandes choses dans la guerre à venir. À cette fin, il m'a demandé trois parchemins de Force. Sachant déjà comment cette guerre se termine, j'aimerais vraiment lui souhaiter bonne chance.~
+
+@10041 =~Les ambitions du capitaine de la garde
+
+J'ai apporté trois parchemins de Force au capitaine de la garde de la famille Saville et reçu son épée en retour. Bien que je ne l'aie jamais connu de son vivant, je me souviendrai de lui.~
+
+@10042 =~Reconstitution des souvenirs de Mandy
+
+Il semble que le problème réside dans le conseiller Andrew. Après que j'ai prononcé le mot de passe devant lui, son comportement a été fort étrange. Il me demande maintenant de persuader Mandy d'accepter sa proposition, sans me dire en quoi elle consiste.~
+
+@10043 =~Reconstitution des souvenirs de Mandy
+
+Afin de découvrir la vérité, je dois jouer mon rôle dans cette comédie. Mandy a maintenant besoin que je recueille l'avis de son épouse.~
+
+@10044 =~Reconstitution des souvenirs de Mandy
+
+J'ai sollicité l'avis de dame Valen, mais elle hésite elle aussi. L'opinion de Block pourrait jouer un rôle décisif dans cette affaire. Je devrais aller lui en parler.~
+
+@10045 =~Reconstitution des souvenirs de Mandy
+
+Pour que Mandy accepte la proposition, je dois lui apporter une tasse de café. Le cuisinier Shawm dit cependant qu'il n'a plus de grains de café. La magicienne Martina aura peut-être une solution.~
+
+@10046 =~Reconstitution des souvenirs de Mandy
+
+J'ai remis la lettre de Block à sa mère. Je suis heureux d'avoir rendu possible ce bref échange entre mère et fils à travers le temps et l'espace. Il est temps de parler à Mandy.~
+
+@10047 =~Reconstitution des souvenirs de Mandy
+
+Mandy ne peut toujours pas se résoudre à accepter la proposition. Andrew a décidé d'utiliser une potion pour le soumettre à sa volonté, et c'est moi qui dois exécuter cet acte. Dois-je vraiment aller demander au cuisinier de coopérer ?~
+
+@10048 =~Reconstitution des souvenirs de Mandy
+
+J'ai enfin amené Mandy à accepter la proposition d'Andrew. Le conseiller semble avoir téléporté Mandy ailleurs. Mon enquête dans l'Espace des souvenirs devrait être achevée. Il est temps de retourner parler à Lagrigi.~
+
+@10049 =~Reconstitution des souvenirs de Mandy
+
+Après avoir rapporté toutes mes découvertes à Lagrigi, la sortie de l'Espace des souvenirs a été scellée par une force inconnue. Je dois maintenant en découvrir l'origine.~
+
+@10050 =~Reconstitution des souvenirs de Mandy
+
+J'ai tué le conseiller. De toute évidence, il était à l'origine du problème. Mais il a révélé certaines choses que j'ignorais. À mon départ d'ici, il faudra que j'obtienne davantage d'explications.~
+
+@10051 =~Reconstitution des souvenirs de Mandy
+
+J'ai enfin complètement échappé à l'espace-temps des souvenirs, emportant pour butin un contrat couvert de runes qui permettra de restaurer la mémoire de Mandy. J'y ai reconstitué une partie de la vérité et découvert qu'un fidèle de Cyric est responsable de la tragédie des Saville. Mais Lagrigi poursuit lui aussi un objectif particulier.~
+
+@10052 =~Au terme de l'espace et du temps
+
+La vérité m'apparaît peu à peu. Je réalise qu'il ne s'agit pas seulement de la tragédie de la famille Saville, mais d'une intrigue entre les dieux. J'ignore si je devrais encore poursuivre, mais j'espère au moins sauver Mandy et son fils Block.~
+
+@10053 =~Au terme de l'espace et du temps
+
+Me voici à nouveau dans cet espace-temps empli de runes magiques, les souvenirs les plus enfouis de Mandy. C'est peut-être ici qu'il a finalement signé le contrat. Quoi qui m'attende devant moi, je ne peux que me battre de toutes mes forces.~
+
+@10054 =~Au terme de l'espace et du temps
+
+Je pense que toute cette affaire est enfin arrivée à son dénouement. Je n'ai pas pu vaincre Andrew dans l'espace-temps des souvenirs, mais j'ai tué l'incarnation de Mandy. Le contrat a ainsi été rompu, et la mort de Mandy a rendu possible la renaissance de la famille Saville. Par ailleurs, le complot de Cyric a échoué. J'espère avoir choisi le bon camp dans ce conflit divin. Block et Lagrigi sont partis, et le bâtiment ancien est à nouveau sans maître. Mais quelqu'un pourrait peut-être le gérer à leur place.~
+
+@10055 =~Demande d'extermination de morts-vivants
+
+J'ai échoué. Je n'ai pas pu protéger le père de Block, désormais tué par le puissant mort-vivant de la tombe. J'ignore comment affronter les habitants du bâtiment ancien...~
+
+@10056 =~Une arme pour la vie
+
+J'ai ramassé un étrange manche de masse dans l'espace-temps des souvenirs. Il semble s'agir d'une arme ou, du moins, d'une partie d'arme. La pièce où il se trouvait semble être l'ancienne chambre de Block. Mieux vaut lui en parler à l'occasion.~
+
+@10057 =~Une arme pour la vie
+
+Ce manche appartient effectivement à une arme de Block, mais il perd actuellement sa puissance. Je dois demander au prêtre d'Ilmater de la Promenade de Waukyne de le purifier à nouveau.~
+
+@10058 =~Une arme pour la vie
+
+J'ai fait purifier la masse de Block par le prêtre d'Ilmater. Bien qu'aucun changement ne soit perceptible pour le moment, il est temps de retourner voir Block.~
+
+@10059 =~Une arme pour la vie
+
+La masse de Block a enfin retrouvé sa puissance d'autrefois, mais cette arme semble m'avoir reconnu comme son nouveau propriétaire. Je devrais en faire bon usage à l'avenir.~

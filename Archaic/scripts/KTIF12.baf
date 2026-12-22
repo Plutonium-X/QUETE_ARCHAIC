@@ -1,0 +1,31 @@
+IF
+GlobalLT("ktrenwu","GLOBAL",17)
+Clicked([0])
+THEN 
+RESPONSE #100
+DisplayStringHead(Myself,@111)
+END
+
+
+IF
+Global("ktrenwu","GLOBAL",17)
+!PartyHasItem("ktqiyu1")
+Clicked([0])
+THEN 
+RESPONSE #100
+DisplayStringHead(Myself,@132)
+END
+
+
+IF
+Global("ktrenwu","GLOBAL",17)
+PartyHasItem("ktqiyu1")
+Clicked([0])
+THEN 
+RESPONSE #100
+DisplayStringHead(Myself,@133)
+ClearAllActions()
+StartCutSceneMode()
+StartCutScene("KTCUTB3")
+SetGlobal("ktrenwu","GLOBAL",18)
+END

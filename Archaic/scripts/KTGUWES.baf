@@ -1,0 +1,23 @@
+IF
+Global("ktguwen","GLOBAL",0)
+See([PC])
+THEN
+RESPONSE #100
+SetGlobal("ktguwen","GLOBAL",1)
+StartDialogueNoSet(Player1)
+Continue()
+END
+
+IF
+Global("ktguwen","GLOBAL",1)
+See([PC])
+THEN
+RESPONSE #100
+SetGlobal("ktguwen","GLOBAL",2)
+StartDialogueNoSet(Player1)
+Continue()
+END
+
+
+
+

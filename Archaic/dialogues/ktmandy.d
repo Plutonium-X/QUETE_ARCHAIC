@@ -1,0 +1,302 @@
+BEGIN KTMANDY
+
+CHAIN IF~Global("ktarea01","KETE01",2) Global("ktrenwu","GLOBAL",0)~THEN KTMANDY MD0
+	@0
+	== KTMANDY @1
+	== KTBLOCK @2
+	== KTMANDY @3
+	== KTBLOCK @4	
+	== KTMANDY @5	
+	== KTBLOCK @6	
+	== KTLAGRE @7	
+	== KTBLOCK @8	
+	== KTLAGRE @9	
+	== KTBLOCK @10	
+	== KTMANDY @11	
+	END
+	IF ~~ THEN 
+	DO ~SetGlobal("ktarea01","KETE01",3)
+		MoveToPointNoInterrupt([340.670])
+		DestroySelf()~
+EXIT	
+	
+CHAIN IF~Global("ktrenwu","GLOBAL",2) Global("ktguancai","AR0807",0)~THEN KTMANDY MD1
+	@12
+	END
+	IF ~~ THEN REPLY @13 GOTO MD2	
+	
+CHAIN KTMANDY MD2
+	@14
+	END
+	IF ~~ THEN REPLY @15 GOTO MD3
+	
+CHAIN KTMANDY MD3
+	@16
+	=@17
+	END
+	IF ~~ THEN REPLY @18 GOTO MD4 	
+	IF ~~ THEN REPLY @19 GOTO MD4 		
+	
+CHAIN KTMANDY MD4	
+	@20
+	=@21
+	END
+	IF ~~ THEN REPLY @22 GOTO MD5
+	IF ~~ THEN REPLY @23 GOTO MD5	
+	
+CHAIN KTMANDY MD5
+	@24
+	END
+	IF ~~ THEN REPLY @25 GOTO MD6	
+	IF ~~ THEN REPLY @26 GOTO MD7		
+	IF ~~ THEN REPLY @27 GOTO MD6
+	
+CHAIN KTMANDY MD6	
+	@28
+	=@29
+	END
+	IF ~~ THEN 
+	DO ~SetGlobal("ktguancai","AR0807",1)
+		AddJournalEntry(@10001,QUEST)~
+EXIT		
+	
+CHAIN KTMANDY MD7	
+	@30
+	=@29	
+	END
+	IF ~~ THEN 
+	DO ~SetGlobal("ktguancai","AR0807",1)
+		AddJournalEntry(@10001,QUEST)~
+EXIT		
+	
+CHAIN IF~Global("ktrenwu","GLOBAL",2) Global("ktguancai","AR0807",2) See(Player1)~THEN KTMANDY MD8	
+	@31
+	END
+	IF ~~ THEN REPLY @32 GOTO MD9	
+	IF ~Global("ktguancai","AR0807",2) PartyHasItem("ktqiyue")~ THEN REPLY @34 GOTO MD10
+
+CHAIN KTMANDY MD9	
+	@33
+	END
+	IF ~~ THEN 	
+EXIT	
+	
+CHAIN KTMANDY MD10
+	@35
+	=@36
+	END
+	IF ~~ THEN REPLY @37 GOTO MD11
+	IF ~~ THEN REPLY @38 GOTO MD11	
+	
+CHAIN KTMANDY MD11	
+	@39
+	=@40
+	END
+	IF ~~ THEN 		
+	DO ~SetGlobal("ktguancai","AR0807",3)
+		StartCutSceneMode()
+		StartCutScene("KTCUTA1")~
+EXIT	
+	
+CHAIN IF~Global("ktrenwu","GLOBAL",2) Global("ktguancai","AR0807",2) !See(Player1)~THEN KTMANDY MD12		
+	@41
+	END
+	IF ~~ THEN 	
+EXIT	
+	
+CHAIN IF~Global("ktrenwu","GLOBAL",3)~THEN KTMANDY MD13
+	@42
+	END
+	IF ~~ THEN REPLY @43 GOTO MD14 	
+	IF ~~ THEN REPLY @44 GOTO MD15	
+	IF ~~ THEN REPLY @45 GOTO MD16	
+	
+CHAIN KTMANDY MD14	
+	@46
+	END
+	IF ~~ THEN 	
+EXIT	
+	
+CHAIN KTMANDY MD16
+	@47
+	END
+	IF ~~ THEN 	
+EXIT	
+	
+CHAIN KTMANDY MD15	
+	@48
+	END
+	IF ~~ THEN 		
+	DO ~SetGlobal("ktrenwu","GLOBAL",4)
+		GiveItemCreate("ktqugan",Player1,1,0,0)
+		DestroySelf()~
+EXIT	
+
+CHAIN IF~Global("ktmandy","GLOBAL",1)~THEN KTMANDY XM0
+	@49
+	END
+	IF ~Global("ktanhao","GLOBAL",7) PartyHasItem("ktkafei")~ THEN REPLY @89 GOTO XM11	
+	IF ~~ THEN REPLY @50 GOTO XM1	 	
+	IF ~~ THEN REPLY @53 GOTO XM2
+	IF ~~ THEN REPLY @57 GOTO XM3
+	IF ~Global("ktanhao","GLOBAL",2)~ THEN REPLY @61 GOTO XM4
+	IF ~Global("ktanhao","GLOBAL",5) PartyHasItem("kthuix1")~ THEN REPLY @78 GOTO XM9
+	
+CHAIN KTMANDY XM1
+	@51
+	=@52
+	END
+	IF ~~ THEN 
+EXIT	
+
+CHAIN KTMANDY XM2	
+	@54
+	=@55
+	=@56
+	END
+	IF ~~ THEN 
+EXIT		
+	
+CHAIN KTMANDY XM3
+	@58
+	=@59
+	=@60
+	END
+	IF ~~ THEN 
+EXIT		
+
+CHAIN KTMANDY XM4	
+	@62
+	END
+	IF ~~ THEN REPLY @63 GOTO XM5	
+	IF ~~ THEN REPLY @64 GOTO XM5		
+
+CHAIN KTMANDY XM5
+	@65
+	=@66
+	=@67
+	END
+	IF ~~ THEN REPLY @68 GOTO XM6	 	
+
+CHAIN KTMANDY XM6	
+	@69
+	=@70
+	=@71
+	END
+	IF ~~ THEN REPLY @72 GOTO XM7	 	
+
+CHAIN KTMANDY XM7	
+	@73
+	=@74
+	=@75
+	END
+	IF ~~ THEN REPLY @76 GOTO XM8	 	
+
+CHAIN KTMANDY XM8		
+	@77
+	END
+	IF ~~ THEN 	
+	DO ~SetGlobal("ktanhao","GLOBAL",3)
+		AddJournalEntry(@10043,QUEST)~
+EXIT	
+
+CHAIN KTMANDY XM9	
+	@79
+	=@80
+	=@81
+	END
+	IF ~~ THEN REPLY @82 GOTO XM10 		
+
+CHAIN KTMANDY XM10
+	@83
+	== KTGUWEN @84
+	== KTMANDY @85
+	== KTGUWEN @86
+	== KTMANDY @87
+	== KTMANDY @88
+	END
+	IF ~~ THEN 	
+	DO ~SetGlobal("ktguwen","GLOBAL",5)
+		TakePartyItemNum("kthuix1",1)
+		DestroyItem("kthuix1") ~
+EXIT		
+	
+CHAIN KTMANDY XM11
+	@90
+	=@91
+	=@92
+	END
+	IF ~~ THEN REPLY @93 GOTO XM12	 	
+	IF ~~ THEN REPLY @94 GOTO XM12	
+
+CHAIN KTMANDY XM12	
+	@101
+	== KTMANDY @95
+	== KTGUWEN @96
+	== KTMANDY @97
+	== KTGUWEN @98	
+	== KTMANDY @99	
+	== KTGUWEN @100
+	END
+	IF ~~ THEN 
+	DO ~ActionOverride("KTMANDY",SetInterrupt(FALSE))
+		ActionOverride("KTGUWEN",SetInterrupt(FALSE))
+		ActionOverride("KTGUWEN",ForceSpell(Myself,DRYAD_TELEPORT)) 
+		ActionOverride("KTMANDY",ForceSpell(Myself,DRYAD_TELEPORT))
+		SetGlobal("ktanhao","GLOBAL",8)
+		TakePartyItemNum("ktkafei",1)
+		DestroyItem("ktkafei") 
+		AddExperienceParty(3000)	
+		AddJournalEntry(@10048,QUEST)~
+EXIT		
+
+CHAIN IF~Global("ktmandy","GLOBAL",10)~THEN KTMANDY ZZ1
+	@102
+	== KTGUWEN @103
+	== KTMANDY @104
+	== KTGUWEN @105
+	== KTGUWEN @106
+	== KTMANDY @107
+	== KTGUWEN @108	
+	== KTGUWEN @109
+	== KTGUWEN @110
+	== KTMANDY @111	
+	== KTGUWEN @112	
+	== KTMANDY @113	
+	== KTGUWEN @114	
+	== KTGUWEN @115	
+	== KTMANDY @116			
+	END
+	IF ~~ THEN REPLY @117 EXTERN KTGUWEN ZZ2	  	
+	IF ~~ THEN REPLY @118 EXTERN KTGUWEN ZZ2	  	
+	IF ~~ THEN REPLY @119 EXTERN KTGUWEN ZZ2	  	
+
+CHAIN KTGUWEN ZZ2			
+	@120
+	END
+	IF ~~ THEN REPLY @121 GOTO ZZ3   	
+
+CHAIN KTGUWEN ZZ3		
+	@122
+	=@123
+	=@124
+	=@125
+	END
+	IF ~~ THEN REPLY @126 GOTO ZZ4   	
+
+CHAIN KTGUWEN ZZ4	
+	@127
+	END
+	IF ~~ THEN REPLY @128 GOTO ZZ5   	
+
+CHAIN KTGUWEN ZZ5		
+	@129
+	=@130
+	=@131
+	END
+	IF ~~ THEN 
+	DO ~SetGlobal("ktmandy","GLOBAL",11)
+		StartCutSceneMode()
+		StartCutScene("KTCUTB6")~
+EXIT
+

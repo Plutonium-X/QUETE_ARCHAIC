@@ -1,0 +1,526 @@
+@0=~Contrat vierge~
+@1=~Vous avez découvert cet objet en fouillant minutieusement une tombe. Bien que ce contrat paraisse fort ancien, son apparence reste très élégante et soignée. Son contenu est pourtant entièrement vierge et il dégage une indéniable aura de magie maléfique.~
+@2=~Sang de la liche Jeeves~
+@3=~Cette fiole de sang appartenait à la liche Jeeves. Le sang écarlate continue de former d'effrayantes bulles. De son vivant, Jeeves était un intendant consciencieux au service d'une famille noble de l'Amn, mais il semble avoir connu auparavant le père de Block Saville.~
+@4=~Condensation des souvenirs +3~
+@5=~Ce bâton trouvé sur le cadavre de la liche Jeeves semble avoir appartenu à l'intendant de son vivant et l'avoir accompagné fort longtemps. De couleur brun fauve, son extrémité se divise comme une paire d'ailes et sa poignée est en ébène de première qualité. En le tenant, vous sentez une foule de souvenirs affluer dans votre esprit, comme si une vie entière y était condensée. Ce bâton accroît la capacité de mémorisation de son porteur et améliore ses aptitudes au combat. Son énergie mentale lui confère également des sorts de protection de haut niveau.
+
+PARAMÈTRES :
+
+Capacités d’équipement :
+- Un emplacement de sort supplémentaire aux niveaux 4 et 5
+
+Capacités de charge :
+- Transformation de Tenser (instantané) : 1 fois par jour
+- Projection d’image (instantané) : 1 fois par jour
+
+TAC0 : +3
+Dégâts : 1D6+3 (contondants)
+Facteur de vitesse : 1
+Type de compétence : Bâton
+Type : À deux mains
+Requis :
+Force : 5
+
+Poids : 4~
+@6=~Don des premiers jours +4~
+@7=~Cette masse d'armes appartenait à Block, le dernier héritier de la famille Saville. Très jeune, il montra des dispositions remarquables pour la foi. Comme son nom l'indique, Don des premiers jours était l'arme que Block reçut lorsqu'il embrassa la voie de la prêtrise, mais il la perdit lors d'une rencontre. L'arme réapparut miraculeusement dans l'Espace des souvenirs, reposant paisiblement dans l'ancienne chambre de Block.
+
+Après avoir fusionné avec les essences d’ombre et de tromperie, cette arme peut déployer une puissance encore plus grande.
+
+PARAMÈTRES :
+
+Capacités d’équipement :
+- Sagesse : +2
+- Points de vie : +15
+- Régénère 3 points de vie par round
+
+Capacités de combat :
+- 30 % de chances par coup de lancer Rayon de gloire
+
+TAC0 : +4
+Dégâts : 1D6+5 (contondants)
+Facteur de vitesse : 3
+Type de compétence : Masse d’armes
+Type : À une main
+Requis :
+Force : 10
+
+Poids : 6~
+@8=~Corps de Mandy~
+@9=~Il s'agit du corps du père de Block, tombé dans le coma à la suite des événements liés à la liche dans le Quartier du Cimetière. Vous vous inquiétez de savoir si son esprit pourra retrouver son état normal. Il ne vous reste qu'à le ramener au plus vite sur la Promenade de Waukyne. En revanche, son corps est vraiment lourd.~
+@10=~Étrange parchemin de Souhait mineur~
+@11=~Le parchemin de cet étrange Souhait mineur est très abîmé. Ses runes ont été effacées à plusieurs reprises, ce qui lui donne un aspect inquiétant. Cependant, les incantations sont tracées si soigneusement que même une personne ignorante de la magie peut les lire.~
+@12=~Plume magique~
+@13=~Cette plume magique aux couleurs chatoyantes porte pourtant la souillure des plans inférieurs. Elle appartenait à une magicienne de Féérune qui, de son vivant, se transforma en un terrible démon avant de disparaître de l'histoire. Nul ne sait ce qu'elle a réellement traversé.~
+@14=~Vide antimagique +3~
+@15=~Bien que cet arc long ait été fabriqué sur le plan Primaire, il a traversé de nombreux royaumes au fil des millénaires. Son corps est en vieux bouleau rouge, et sa corde enduite d'une huile antimagique qui ne sèche jamais. Son histoire dépasse même les plus anciennes archives connues. Selon une légende, une jeune fille naquit au cours d'une tempête dont les vents ravagèrent son village. Tous ses habitants la prirent pour l'incarnation d'un démon, hormis son père qui continua à l'aimer. Pour protéger sa fille, il insuffla son âme dans cet arc afin de veiller éternellement sur elle.
+
+PARAMÈTRES :
+
+Capacités d’équipement :
+- Attaques par round : +1
+- Utilise le bonus de Force
+- Résistance à la magie : +5 %
+
+Capacités de charge :
+- Crée 4 flèches antimagiques par jour
+
+TAC0 : +3
+Facteur de vitesse : 4
+Type de compétence : Arc long
+Type : À deux mains
+Requis :
+Force : 6
+
+Poids : 2~
+@16=~Haut-Brion de collection~
+@17=~Ce vin a une robe particulièrement limpide. Lorsque vous agitez la bouteille, il adhère durablement aux parois. Il suffit de l'entrouvrir pour percevoir un puissant bouquet. Malgré sa présentation fort simple, vous êtes certain qu'il s'agit bien du précieux Haut-Brion.~
+@18=~Décret familial +3~
+@19=~Ce bouclier possède un poli remarquable. Sa forme particulière a été dessinée spécialement et il est façonné dans de l'or de première qualité provenant de Keczulla. Il a toujours appartenu à la famille Saville et symbolise la gloire passée de cette maison noble. Les Saville étaient connus pour leur discipline et leur promptitude à agir, qualités dont ce bouclier est lui-même empreint. Il offre non seulement une protection efficace à son porteur, mais influe subtilement sur lui, l'aidant à s'acquitter de ses tâches avec plus d'efficacité.
+
+PARAMÈTRES :
+
+Capacités d’équipement :
+- CA : +4
+- Dextérité : +1
+- Augmentation de la vitesse de déplacement
+- Un emplacement de sort supplémentaire aux niveaux 2 et 3
+
+Requis :
+Force : 12
+
+Poids : 3~
+@20=~Poussière d'ombre~
+@21=~Ces poussières proviennent de puissantes créatures d'ombre d'un autre monde, souvent engendrées par des souvenirs ou des expériences douloureuses. Elles sont d'une nature profondément ténébreuse et imprégnées de magie puissante. Personne ne souhaiterait les porter indéfiniment.~
+@22=~Pierre d'Ioun d'essence d'ombre~
+@23=~Cette pierre d'Ioun est formée de poussière d'ombre condensée. Ces poussières proviennent de puissantes créatures d'ombre d'un autre monde, souvent engendrées par des souvenirs ou des expériences douloureuses. Elles sont d'une nature profondément ténébreuse et imprégnées de magie puissante. Personne ne souhaiterait les porter indéfiniment.
+
+Cependant, la pierre d'Ioun ainsi formée possède des effets magiques puissants. L'énergie de l'ombre gravite autour de la tête de son porteur, renforçant sa puissance et sa résistance afin de le protéger des ombres et des morts-vivants. Seule une personne d'une constitution exceptionnelle peut cependant résister à son influence ténébreuse.
+
+PARAMÈTRES :
+
+Capacités d’équipement :
+- Immunité aux maladies
+- Immunité à l’absorption de niveau
+
+Requis :
+Constitution : 16
+
+Poids : 1~
+@24=~Sac d'Oriel~
+@25=~Ce sac appartient à Oriel et renferme tous les biens qu'elle possédait dans les Bidonvilles. Il est plein à craquer, mais son poids reste supportable.~
+@26=~Sac sans fond d'Oriel~
+@27=~Ce sac est en réalité un sac sans fond découvert par Oriel dans le Quartier du Gouvernement. Son premier propriétaire était peut-être un noble distrait, mais il vous appartient désormais. Comme les autres sacs sans fond, il permet d'entreposer toutes sortes d'objets.~
+@28=~Coupe magique de chance~
+@29=~Cette coupe merveilleuse produit spontanément un vin rafraîchissant par le fond. Même si vous la videz complètement, elle se remplit de vin frais le lendemain. Ce vin possède un effet magique séduisant : il procure au buveur une extraordinaire sensation de chance, tout en l'enivrant fortement, bien entendu.
+
+PARAMÈTRES :
+
+Capacités spéciales :
+- Chance : +1 pendant 1 tour après consommation
+
+Capacités de charge :
+- Produit une nouvelle coupe de vin chaque jour~
+@30=~Boulette de riz à la sauce soja~
+@31=~Cette boulette de riz a été préparée à la hâte par le cuisinier Shawm. Sa forme rappelle le Kara-Tur et elle semble plutôt appétissante. Son goût doit également être délicieux.
+
+PARAMÈTRES :
+
+Capacités spéciales :
+- Restaure 10 points de vie~
+@32=~Tab~
+@33=~Tab est un chat à poil court à la robe dorée dégradée, appartenant à une race très prisée. Ses yeux vert émeraude et son pelage brillant témoignent des bons soins dont il bénéficie. Il repose désormais avec curiosité dans votre sac, en sortant de temps en temps sa tête toute ronde.~
+@34=~Corset du charme mature~
+@35=~On dit qu'il faut du temps pour acquérir toute sa valeur, et le charme des femmes obéit également à ce principe. Ce corset appartient à dame Margaret, qui le porte depuis de nombreuses années. Ses lacets rouge vif soulignent la séduction de plus en plus mûre de la dame. Quiconque le porte sent son charisme s'accroître.
+
+PARAMÈTRES :
+
+Capacités d’équipement :
+- Charisme : +1
+- Résistance aux projectiles : +5 %
+- Jets de sauvegarde contre les souffles : +1
+
+Capacités de charge :
+- Charme néfaste (instantané) : 1 fois par jour
+
+Poids : 2~
+@36=~Caisse d'ingrédients~
+@37=~Cette caisse d'ingrédients a été achetée pour vous par Oriel. Elle est vraiment lourde, elle doit contenir quantité de provisions. Vous feriez mieux de la porter au cuisinier rapidement pour éviter que son contenu ne se gâte.~
+@38=~Cuisse de poulet grillée~
+@39=~Cette cuisse de poulet a d'abord mariné dans des condiments avant d'être grillée sur des braises de charbon. Sa peau est dorée et croustillante, sa chair tendre et juteuse, et sa saveur excellente.
+
+PARAMÈTRES :
+
+Capacités spéciales :
+- Restaure 40 points de vie~
+@40=~Steak poêlé~
+@41=~La partie la plus tendre des côtes de bœuf est assaisonnée de poivre et d'épices, puis poêlée dans l'huile jusqu'à une cuisson à point. Les connaisseurs savent à quel point la cuisson d'un steak est importante.
+
+PARAMÈTRES :
+
+Capacités spéciales :
+- Restaure les niveaux absorbés~
+@42=~Beignet au chocolat~
+@43=~Nul ne déteste les douceurs, et même la plus grande maîtrise de soi résiste mal à cette gourmandise. Ce beignet en forme d'anneau est recouvert de chocolat et agrémenté de sirop.
+
+PARAMÈTRES :
+
+Capacités spéciales :
+- Invisibilité pendant 6 heures~
+@44=~Hamburger au porc~
+@45=~Selon la rumeur, les premiers à avoir inventé cet aliment étaient les dockers de Keczulla. Il se compose de deux tranches de pain garnies de divers ingrédients, généralement du porc, des tomates et de la laitue.
+
+PARAMÈTRES :
+
+Capacités spéciales :
+- Entre dans un état de rage spécial~
+@46=~Raviolis à la vapeur~
+@47=~Ces pâtes singulières sont originaires du Kara-Tur, en Orient, où elles constituent un mets privilégié lors des fêtes et réunions familiales. Une pâte enveloppe la farce, puis les raviolis sont cuits à la vapeur dans un panier.
+
+PARAMÈTRES :
+
+Capacités spéciales :
+- Jets de sauvegarde contre les sorts : +1 de manière permanente~
+@48=~Bar cuit à la vapeur~
+@49=~Le bar est réputé pour sa chair particulièrement délicate, bien supérieure à celle de la carpe ou du carassin. Ce plat illustre comment une préparation simple peut donner un mets exquis : la chair du bar accompagnée d'une sauce soja particulière laisse un souvenir inoubliable.
+
+PARAMÈTRES :
+
+Capacités spéciales :
+- CA : +1 de manière permanente~
+@50=~Côtes d'agneau à la recette secrète~
+@51=~Rien ne satisfait mieux l'appétit qu'un bon repas de côtes d'agneau rôties. De la viande de première qualité, accompagnée d'olives et de feuilles de légumes, saupoudrée de cumin et nappée de sauce : voilà le secret de ce plat.
+
+PARAMÈTRES :
+
+Capacités spéciales :
+- TAC0 : +1 de manière permanente~
+@52=~Journal d'Andrew~
+@53=~Comme l'indique la première page, ce journal appartient au conseiller Andrew. Il reposait tranquillement sur le sol, apparemment oublié par le conseiller dans ses appartements. Sa couverture porte des marques déformées et sent le sang, dégageant une aura de terreur et de ténèbres. Vous parvenez péniblement à l'ouvrir, mais n'y voyez que des symboles et des images totalement indéchiffrables. Vous êtes certain que ce texte n'est pas rédigé dans une langue que vous puissiez comprendre.~
+@54=~Parchemins froissés~
+@55=~Cette pile de parchemins froissés est très abîmée, mais semble encore utilisable. Quelques espaces vierges subsistent entre les traces de runes.~
+@56=~Voici le parchemin de Souhait mineur fabriqué à partir des parchemins froissés que vous avez rapportés. Vous savez parfaitement de quoi il s'agit, mais Martina en attend toujours beaucoup. Mieux vaut accomplir votre tâche dans le cercle magique qu'elle vous a désigné...~
+@57=~Gâteau aux fruits rouges et bleus~
+@58=~Ce gâteau avait été préparé par Martina pour célébrer le succès de son projet, à l'occasion d'une grande fête au château des Saville. Mais les choses ne se sont pas déroulées comme prévu. Le moment ne semble pas propice aux réjouissances.
+
+PARAMÈTRES :
+
+Capacités spéciales :
+- Résistance au froid : +5 % de manière permanente
+- Résistance au feu : +5 % de manière permanente~
+@59=~Bouquet de roses~
+@60=~Voici le bouquet de roses acheté à Yelen. Les couleurs en sont éclatantes et les fleurs bien épanouies. Chaque fleur a son langage propre, et la rose symbolise à jamais l'amour fidèle.
+
+PARAMÈTRES :
+
+Capacités spéciales :
+- Restaure 15 points de vie~
+@61=~Étrange fleur~
+@62=~Voici l'étrange fleur que vous avez achetée à Yelen. Sa couleur est exceptionnellement vive et elle ressemble à une rose. Chaque fleur a son langage propre, mais vous ignorez totalement ce que celle-ci symbolise.
+
+PARAMÈTRES :
+
+Capacités spéciales :
+- Force : 19
+- Constitution : 19
+- Intelligence : 4
+- Sagesse : 4
+- Les effets ci-dessus durent 1 tour~
+@63=~Poussière de tromperie~
+@64=~Ces poussières proviennent de puissantes créatures de tromperie d'un autre monde, souvent engendrées par des souvenirs ou des expériences douloureuses. Elles sont d'une nature profondément maléfique et imprégnées de magie puissante. Personne ne souhaiterait les porter indéfiniment.~
+@65=~Pierre d'Ioun d'essence de tromperie~
+@66=~Cette pierre d'Ioun est formée de poussière de tromperie condensée. Ces poussières proviennent de puissantes créatures d'ombre d'un autre monde, souvent engendrées par des souvenirs ou des expériences douloureuses. Elles sont d'une nature profondément ténébreuse et imprégnées de magie puissante. Personne ne souhaiterait les porter indéfiniment.
+
+Cependant, la pierre d'Ioun ainsi formée possède des effets magiques puissants. L'énergie de tromperie gravite autour de la tête de son porteur et renforce plusieurs de ses caractéristiques. Seule une personne d'une sagesse exceptionnelle peut cependant résister à son influence trompeuse.
+
+PARAMÈTRES :
+
+Capacités d’équipement :
+- Constitution : +1
+- Intelligence : +1
+
+Requis :
+Sagesse : 16
+
+Poids : 1~
+@67=~Volonté chanceuse +2~
+@68=~Cette épée a longtemps appartenu à Miller, un guerrier expérimenté, jusqu'à ce qu'il la remette à <CHARNAME>, ou plutôt à Jeeves dans l'Espace des souvenirs. Sur le champ de bataille, Miller faisait preuve d'une volonté inébranlable et ne cédait à aucune tentation. Sa chance lui permit également d'échapper à d'innombrables blessures mortelles. Peut-être devait-il ces qualités à cette épée.
+
+PARAMÈTRES :
+
+Capacités d’équipement :
+- Chance : +1
+- Immunité au charme
+
+Capacités de combat :
+- 15 % de chances par coup de lancer Force
+
+TAC0 : +2
+Dégâts : 1D8+2 (tranchants)
+Facteur de vitesse : 3
+Type de compétence : Épée longue
+Type : À une main
+Requis :
+Force : 6
+
+Poids : 3~
+@69=~Lettre manuscrite de Block~
+@70=~Cette lettre a été écrite de la main de Block, dans une écriture très soignée et élégante, et porte sa signature. Il y exhorte sa mère à faire accepter à Mandy la proposition d'Andrew, quelle qu'elle soit.~
+@71=~Cette lettre a été écrite de la main de Block, dans une écriture très soignée et élégante, et porte sa signature. Il y exhorte sa mère à faire accepter à Mandy la proposition d'Andrew, quelle qu'elle soit.
+
+Lorsque vous l'avez montrée à dame Valen, elle a également signé sous le nom de Block.~
+@72=~Potion d'Andrew~
+@73=~Cette potion a été spécialement préparée par le conseiller Andrew. Vous ignorez ses ingrédients. Mais il est facile de comprendre que celui qui la boira subira une altération de sa conscience et deviendra docile aux ordres.~
+@74=~Café moulu à la main~
+@75=~Le café moulu à la main compte parmi les cafés de qualité supérieure. Contrairement aux poudres de café bon marché, moudre directement les grains permet de libérer pleinement leurs arômes et procure au buveur une sensation de détente physique et mentale.~
+@76=~Grains de café~
+@77=~Les grains de café servent à préparer le café. Ce sont en réalité les graines d'un fruit, composé de deux graines ovales qui se font face. Les différentes variétés de grains produisent des cafés aux saveurs très différentes.~
+@78=~Lame spatio-temporelle +3~
+@79=~Certains érudits pensent qu'en dehors du plan Primaire existent des univers légendaires où le temps s'écoule à rebours. La convergence d'essences de l'espace et du temps crée parfois un espace-temps indépendant dans une faille, où les repères sont entièrement différents de ceux du plan Primaire. La légende veut que ceux qui entrent dans ces failles temporelles ne puissent guère s'échapper de ce vide énergétique. Malgré cela, des aventuriers s'y précipitent volontiers. Cette arme est formée d'essences spatio-temporelles réunies et possède un mystérieux potentiel de manipulation du temps et de l'espace.
+
+PARAMÈTRES :
+
+Capacités d’équipement :
+- Attaques par round : +1
+- Jets de sauvegarde contre la mort : +1
+
+Capacités de combat :
+- 25 % de chances par coup de ralentir la cible
+- 15 % de chances par coup de lancer Déviation de sorts
+
+TAC0 : +3
+Dégâts : 1D10+3 ; +3 dégâts magiques
+Type de dégâts : tranchants
+Facteur de vitesse : 1
+Type de compétence : Katana
+Type : À une main
+Requis :
+Force : 6
+
+Poids : 3~
+@80=~Hallebarde spatio-temporelle +3~
+@81=~Certains érudits pensent qu'en dehors du plan Primaire existent des univers légendaires où le temps s'écoule à rebours. La convergence d'essences de l'espace et du temps crée parfois un espace-temps indépendant dans une faille, où les repères sont entièrement différents de ceux du plan Primaire. La légende veut que ceux qui entrent dans ces failles temporelles ne puissent guère s'échapper de ce vide énergétique. Malgré cela, des aventuriers s'y précipitent volontiers. Cette arme est formée d'essences spatio-temporelles réunies et possède un mystérieux potentiel de manipulation du temps et de l'espace.
+
+PARAMÈTRES :
+
+Capacités d’équipement :
+- Attaques par round : +1
+- Jets de sauvegarde contre la mort : +1
+
+Capacités de combat :
+- 25 % de chances par coup de ralentir la cible
+- 15 % de chances par coup de lancer Déviation de sorts
+
+TAC0 : +3
+Dégâts : 1D10+3 ; +3 dégâts magiques
+Type de dégâts : perforants
+Facteur de vitesse : 6
+Type de compétence : Hallebarde
+Type : À deux mains
+Requis :
+Force : 13
+
+Poids : 11~
+@82=~Contrat couvert de runes~
+@83=~Ce contrat est identique à celui que vous aviez trouvé dans la tombe de la liche Jeeves. Seule différence : le contrat vierge est désormais couvert d'étranges inscriptions. Il dégage une aura de magie maléfique plus dangereuse encore, et ses runes semblables à des yeux paraissent vous observer constamment.~
+@84=~Cœur du céleste déchu~
+@85=~Ce cœur imprégné d'énergie ténébreuse appartient à un céleste déchu. Il contient toute la puissance divine qui a formé l'Espace des souvenirs. En utilisant ce cœur, on provoque l'effondrement de cet espace et l'expulsion de toutes les créatures qui s'y trouvent.~
+@86=~Terrible Trou noir +5~
+@87=~Aucun habitant du plan Primaire n'a jamais vu cette arme. Elle existe dans l'interstice entre souvenirs et réalité, au sein du champ de force de plusieurs espaces-temps qui se chevauchent. Cette épée à deux mains concentre une immense énergie ténébreuse pouvant même provoquer l'effondrement de l'espace-temps. Elle constitue donc en elle-même un terrifiant trou noir inconnu. Bien des divinités auraient tenté de se dissimuler entre les plans pour manipuler les liens entre les dieux et les mortels, mais aucune ne semble véritablement y être parvenue. Des théologiens affirment qu'une telle entreprise est vaine, car toutes les voies entre les plans sont sous le contrôle de la maîtresse de Sigil. Quoi qu'il en soit, l'immense puissance de cette arme est évidente.
+
+PARAMÈTRES :
+
+Capacités d’équipement :
+- Force : +2
+- Résistance à l’acide : +20 %
+
+Capacités de combat :
+- 20 % de chances par coup de lancer Arrêt du temps
+- Restaure 5 points de vie par coup
+
+TAC0 : +5
+Dégâts : 1D10+5 ; +5 dégâts d’acide
+Type de dégâts : tranchants
+Facteur de vitesse : 5
+Type de compétence : Épée à deux mains
+Type : À deux mains
+Requis :
+Force : 14
+
+Poids : 9~
+@88=~Poussière spectrale~
+@89=~Ces poussières proviennent de puissantes créatures spectrales d'un autre monde, souvent engendrées par des souvenirs ou des expériences douloureuses. Elles sont d'une nature profondément maléfique et imprégnées de magie puissante. Personne ne souhaiterait les porter indéfiniment.~
+@90=~Pierre d'Ioun d'essence spectrale~
+@91=~Cette pierre d'Ioun est formée de poussière spectrale condensée. Ces poussières proviennent de puissantes créatures d'ombre d'un autre monde, souvent engendrées par des souvenirs ou des expériences douloureuses. Elles sont d'une nature profondément ténébreuse et imprégnées de magie puissante. Personne ne souhaiterait les porter indéfiniment.
+
+Cependant, la pierre d'Ioun ainsi formée possède des effets magiques puissants. L'énergie spectrale gravite autour de la tête de son porteur et renforce ses défenses à de nombreux égards. Seule une personne d'une intelligence exceptionnelle peut cependant résister à son influence mortelle.
+
+PARAMÈTRES :
+
+Capacités d’équipement :
+- CA : +1
+- Résistance au feu magique : +15 %
+- Résistance au froid magique : +15 %
+
+Requis :
+Intelligence : 16
+
+Poids : 1~
+@92=~Dissimulation dans la faille +4~
+@93=~Cette armure de cuir ne figure dans aucune histoire connue. Alors que les voleurs de ce monde affinaient leur art, elle reposait tranquillement dans une faille spatio-temporelle, attendant son maître inconnu. La friction et le choc des espaces engendrent une mystérieuse énergie ténébreuse. Lorsque cette énergie s'attache à une armure ordinaire, elle engendre des effets incroyables. Elle dissimule son porteur dans une autre dimension plutôt que dans les ombres, rendant toutes les attaques sournoises du voleur encore plus meurtrières.
+
+PARAMÈTRES :
+
+Capacités d’équipement :
+- Multiplicateur d’attaque sournoise : +1
+- Dissimulation dans l’ombre : +20 %
+- Détection des illusions : +20 %
+
+CA : 4
+Requis :
+Force : 3
+
+Poids : 4~
+@94=~Vide antimagique +4~
+@95=~Bien que cet arc long ait été fabriqué sur le plan Primaire, il a traversé de nombreux royaumes au fil des millénaires. Son corps est en vieux bouleau rouge, et sa corde enduite d'une huile antimagique qui ne sèche jamais. Son histoire dépasse même les plus anciennes archives connues. Selon une légende, une jeune fille naquit au cours d'une tempête dont les vents ravagèrent son village. Tous ses habitants la prirent pour l'incarnation d'un démon, hormis son père qui continua à l'aimer. Pour protéger sa fille, il insuffla son âme dans cet arc afin de veiller éternellement sur elle.
+
+Après avoir fusionné avec les essences d’ombre et de tromperie, cette arme peut déployer une puissance encore plus grande.
+
+PARAMÈTRES :
+
+Capacités d’équipement :
+- Attaques par round : +1
+- Utilise le bonus de Force
+- Résistance à la magie : +15 %
+
+Capacités de charge :
+- Crée 8 flèches antimagiques par jour
+
+TAC0 : +4
+Facteur de vitesse : 3
+Type de compétence : Arc long
+Type : À deux mains
+Requis :
+Force : 6
+
+Poids : 2~
+@96=~Lame spatio-temporelle +4~
+@97=~Certains érudits pensent qu'en dehors du plan Primaire existent des univers légendaires où le temps s'écoule à rebours. La convergence d'essences de l'espace et du temps crée parfois un espace-temps indépendant dans une faille, où les repères sont entièrement différents de ceux du plan Primaire. La légende veut que ceux qui entrent dans ces failles temporelles ne puissent guère s'échapper de ce vide énergétique. Malgré cela, des aventuriers s'y précipitent volontiers. Cette arme est formée d'essences spatio-temporelles réunies et possède un mystérieux potentiel de manipulation du temps et de l'espace.
+
+Après avoir fusionné avec les essences d’ombre et de tromperie, cette arme peut déployer une puissance encore plus grande.
+
+PARAMÈTRES :
+
+Capacités d’équipement :
+- Attaques par round : +1
+- Jets de sauvegarde contre la mort : +2
+
+Capacités de combat :
+- 30 % de chances par coup de ralentir la cible
+- 20 % de chances par coup de lancer Déviation de sorts
+
+TAC0 : +3
+Dégâts : 1D10+4 ; +4 dégâts magiques
+Type de dégâts : tranchants
+Facteur de vitesse : 0
+Type de compétence : Katana
+Type : À une main
+Requis :
+Force : 6
+
+Poids : 3~
+@98=~Hallebarde spatio-temporelle +4~
+@99=~Certains érudits pensent qu'en dehors du plan Primaire existent des univers légendaires où le temps s'écoule à rebours. La convergence d'essences de l'espace et du temps crée parfois un espace-temps indépendant dans une faille, où les repères sont entièrement différents de ceux du plan Primaire. La légende veut que ceux qui entrent dans ces failles temporelles ne puissent guère s'échapper de ce vide énergétique. Malgré cela, des aventuriers s'y précipitent volontiers. Cette arme est formée d'essences spatio-temporelles réunies et possède un mystérieux potentiel de manipulation du temps et de l'espace.
+
+Après avoir fusionné avec les essences d’ombre et de tromperie, cette arme peut déployer une puissance encore plus grande.
+
+PARAMÈTRES :
+
+Capacités d’équipement :
+- Attaques par round : +1
+- Jets de sauvegarde contre la mort : +2
+
+Capacités de combat :
+- 30 % de chances par coup de ralentir la cible
+- 20 % de chances par coup de lancer Déviation de sorts
+
+TAC0 : +4
+Dégâts : 1D10+4 ; +4 dégâts magiques
+Type de dégâts : perforants
+Facteur de vitesse : 5
+Type de compétence : Hallebarde
+Type : À deux mains
+Requis :
+Force : 13
+
+Poids : 11~
+@100=~Condensation des souvenirs +4~
+@101=~Ce bâton trouvé sur le cadavre de la liche Jeeves semble avoir appartenu à l'intendant de son vivant et l'avoir accompagné fort longtemps. De couleur brun fauve, son extrémité se divise comme une paire d'ailes et sa poignée est en ébène de première qualité. En le tenant, vous sentez une foule de souvenirs affluer dans votre esprit, comme si une vie entière y était condensée. Ce bâton accroît la capacité de mémorisation de son porteur et améliore ses aptitudes au combat. Son énergie mentale lui confère également des sorts de protection de haut niveau.
+
+Après avoir fusionné avec les essences d’ombre et de tromperie, cette arme peut déployer une puissance encore plus grande.
+
+PARAMÈTRES :
+
+Capacités d’équipement :
+- Un emplacement de sort supplémentaire aux niveaux 4, 5 et 6
+
+Capacités de charge :
+- Transformation de Tenser (instantané) : 2 fois par jour
+- Projection d’image (instantané) : 2 fois par jour
+
+TAC0 : +4
+Dégâts : 1D6+4 (contondants)
+Facteur de vitesse : 0
+Type de compétence : Bâton
+Type : À deux mains
+Requis :
+Force : 5
+
+Poids : 4~
+@102=~Don des premiers jours +3~
+@103=~Cette masse d'armes appartenait à Block, le dernier héritier de la famille Saville. Très jeune, il montra des dispositions remarquables pour la foi. Comme son nom l'indique, Don des premiers jours était l'arme que Block reçut lorsqu'il embrassa la voie de la prêtrise, mais il la perdit lors d'une rencontre. L'arme réapparut miraculeusement dans l'Espace des souvenirs, reposant paisiblement dans l'ancienne chambre de Block.
+
+PARAMÈTRES :
+
+Capacités d’équipement :
+- Sagesse : +1
+- Points de vie : +10
+- Régénère 3 points de vie par round
+
+Capacités de combat :
+- 20 % de chances par coup de lancer Rayon de gloire
+
+TAC0 : +3
+Dégâts : 1D6+4 (contondants)
+Facteur de vitesse : 4
+Type de compétence : Masse d’armes
+Type : À une main
+Requis :
+Force : 10
+
+Poids : 6~
+@104=~Manche de masse luminescent~
+@105=~Cet étrange manche de masse attire aussitôt votre attention. Il est transparent et immatériel, comme s'il n'existait pas dans ce monde. Son extrémité émet une lumière vive, semblant vous inviter à le ramasser. Vous saisissez délicatement l'une de ses extrémités, mais n'éprouvez aucune sensation de contact.~
+@106=~Aucun habitant du plan Primaire n'a jamais vu cette arme. Elle existe dans l'interstice entre souvenirs et réalité, au sein du champ de force de plusieurs espaces-temps qui se chevauchent. Cette épée à deux mains concentre une immense énergie ténébreuse pouvant même provoquer l'effondrement de l'espace-temps. Elle constitue donc en elle-même un terrifiant trou noir inconnu. Bien des divinités auraient tenté de se dissimuler entre les plans pour manipuler les liens entre les dieux et les mortels, mais aucune ne semble véritablement y être parvenue. Des théologiens affirment qu'une telle entreprise est vaine, car toutes les voies entre les plans sont sous le contrôle de la maîtresse de Sigil. Quoi qu'il en soit, l'immense puissance de cette arme est évidente.
+
+PARAMÈTRES :
+
+Capacités d’équipement :
+- Force : +2
+- Résistance à l’acide : +20 %
+
+Capacités de combat :
+- 20 % de chances par coup de lancer Porte d’ombre
+- Restaure 5 points de vie par coup
+
+TAC0 : +5
+Dégâts : 1D10+5 ; +5 dégâts d’acide
+Type de dégâts : tranchants
+Facteur de vitesse : 5
+Type de compétence : Épée à deux mains
+Type : À deux mains
+Requis :
+Force : 14
+
+Poids : 9~

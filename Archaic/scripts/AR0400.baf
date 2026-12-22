@@ -1,0 +1,26 @@
+IF
+Exists(Player1)
+Global("ktfangdong","GLOBAL",1)
+THEN
+RESPONSE #100
+SetGlobal("ktfangdong","GLOBAL",2)
+CreateCreature("ktfangd",[2380.1782],3)
+Continue()
+END
+
+IF
+Exists(Player1)
+Global("ktfangdong","GLOBAL",5)
+Global("ktmaiha","GLOBAL",3)
+THEN
+RESPONSE #100
+SetGlobal("ktmaiha","GLOBAL",4)
+SetGlobal("ktfangdong","GLOBAL",6)
+CreateCreature("ktfangd",[2380.1782],3)
+CreateCreature("ktmaiha",[2330.1736],14)
+Continue()
+END
+
+
+
+

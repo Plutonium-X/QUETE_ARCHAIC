@@ -1,0 +1,10 @@
+IF
+NumDead("ktdaemo",1)
+Global("ktyumaobi","GLOBAL",3)
+THEN
+RESPONSE #100
+AddJournalEntry(@10006,QUEST)
+SetGlobal("ktyumaobi","GLOBAL",4)
+Continue()
+END
+

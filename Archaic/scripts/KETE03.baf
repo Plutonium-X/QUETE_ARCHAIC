@@ -1,0 +1,31 @@
+IF
+Exists(Player1)
+Global("ktarea03","KETE03",0)
+THEN
+RESPONSE #100
+SetGlobal("ktarea03","KETE03",1)
+CreateCreature("spy406",[219.551],0)
+CreateCreature("spy406",[442.328],0)
+CreateCreature("spy406",[825.340],0)
+CreateCreature("spy406",[1034.542],0)
+CreateCreature("spy406",[880.879],0)
+CreateCreature("spy406",[344.774],0)
+CreateCreature("ktmands",[630.570],8)
+CreateCreature("ktblock",[570.530],13)
+CreateCreature("ktlagre",[415.746],13)
+Explore()
+Continue()
+END
+
+
+IF
+Exists(Player1)
+Global("ktmandy","GLOBAL",6)
+NumDead("kthjumo",5)
+THEN
+RESPONSE #100
+SetGlobal("ktmandy","GLOBAL",7)
+GiveItemCreate("ktyofe1",Player1,1,0,0)
+DisplayStringHead(Player1,@130)
+Continue()
+END

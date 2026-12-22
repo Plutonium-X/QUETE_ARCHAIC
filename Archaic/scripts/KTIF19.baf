@@ -1,0 +1,21 @@
+IF
+Clicked([0])
+!Global("ktfashi","GLOBAL",3)
+THEN 
+RESPONSE #100
+DisplayStringHead(Myself,@126)
+END
+
+
+IF
+Clicked([0])
+Global("ktfashi","GLOBAL",3)
+Global("ktyumaobi","GLOBAL",3)
+THEN 
+RESPONSE #100
+SetGlobal("ktyumaobi","GLOBAL",4)
+DisplayStringHead(Myself,@127)
+ClearAllActions()
+StartCutSceneMode()
+StartCutScene("KTCUTA9")
+END

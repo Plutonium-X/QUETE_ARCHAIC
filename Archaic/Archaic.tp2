@@ -1,0 +1,453 @@
+BACKUP  ~Archaic/backup~
+AUTHOR  ~Merzbau~
+VERSION ~3.4.1~
+README  ~Archaic/Translations/%s/readme.txt~
+
+ALWAYS
+  ACTION_IF GAME_IS ~eet~ BEGIN
+    OUTER_SET bg2_chapter = 12
+  END ELSE BEGIN
+    OUTER_SET bg2_chapter = 0
+  END
+  OUTER_FOR (i=1; i<=10; i=i+1) BEGIN
+    OUTER_SET bg2_chapter = bg2_chapter + 1
+    OUTER_TEXT_SPRINT name_source ~bg2_chapter_%i%~
+    OUTER_SET EVAL ~%name_source%~ = bg2_chapter
+  END
+
+ACTION_DEFINE_ARRAY ktnoconvert BEGIN Setup END
+ACTION_DEFINE_ARRAY ktreload BEGIN END
+
+  LAF HANDLE_CHARSETS
+    INT_VAR
+      infer_charsets = 1
+	  from_utf8 = 1
+    STR_VAR
+      tra_path = EVAL ~%MOD_FOLDER%/Translations~
+      noconvert_array = ktnoconvert
+      reload_array = ktreload
+  END
+END
+
+AUTO_TRA ~Archaic/Translations/%s~
+
+LANGUAGE ~Chinese~
+         ~Schinese~
+         ~Archaic/Translations/Schinese/Setup.tra~
+		 
+LANGUAGE ~Français~
+         ~French~
+         ~Archaic/Translations/French/Setup.tra~
+
+BEGIN @0
+
+ACTION_IF GAME_IS ~BG2EE EET~ THEN BEGIN
+LOAD_TRA ~Archaic/Translations/%LANGUAGE%/Setup.tra~
+ADD_JOURNAL @10000 @10001 @10002 @10003 @10004 @10005 @10006 @10007 @10008 @10009 @10010 @10011 @10012 @10013 @10014 @10015 @10016 @10017 @10018 @10019 @10020 @10021 @10022 @10023 @10024 @10025 @10026 @10027 @10028 @10029 @10030 @10031 @10032 @10033 @10034 @10035 @10036 @10037 @10038 @10039 @10040 @10041 @10042 @10043 @10044 @10045 @10046 @10047 @10048 @10049 @10050 @10051 @10052 @10053 @10054 @10055 @10056 @10057 @10058 @10059
+USING ~Archaic/Translations/%LANGUAGE%/Setup.tra~
+END
+
+APPEND ~state.ids~
+~0x80101FEF CD_STATE_NOTVALID~
+UNLESS ~CD_STATE_NOTVALID~
+
+LAF HANDLE_AUDIO END
+
+COPY_EXISTING ar0700.are override
+ LPF fj_are_structure 
+  INT_VAR
+  fj_type = 2    
+  fj_box_left = 4528
+  fj_box_top = 2705
+  fj_box_right = 4715
+  fj_box_bottom = 2854
+  fj_cursor_idx = 30   // door
+  fj_flags        = 512
+ //   fj_flags        = 4   
+ //   fj_flags        = 512  
+ //   fj_flags        = 516  
+  fj_vertex_0 = 4528 + (2774 << 16)
+  fj_vertex_1 = 4579 + (2854 << 16)
+  fj_vertex_2 = 4715 + (2736 << 16)
+  fj_vertex_3 = 4611 + (2705 << 16)
+ STR_VAR
+  fj_structure_type   = region
+  fj_name             = KETE01  
+  fj_destination_area = KETE01 
+  fj_destination_name = Entry  
+ END
+ LPF fj_are_structure INT_VAR
+  fj_loc_x = 4485
+  fj_loc_y = 2735
+  fj_orientation = 6 
+ STR_VAR
+  fj_structure_type = entrance
+  fj_name = KETE01
+ END
+
+COPY ~Archaic/areas/KETE01.are~  ~override/KETE01.are~
+COPY ~Archaic/areas/KETE02.are~  ~override/KETE02.are~
+COPY ~Archaic/areas/KETE03.are~  ~override/KETE03.are~
+COPY ~Archaic/areas/KETE04.are~  ~override/KETE04.are~
+COPY ~Archaic/areas/KETE05.are~  ~override/KETE05.are~
+COPY ~Archaic/areas/KETE06.are~  ~override/KETE06.are~
+COPY ~Archaic/areas/KETE01.WED~  ~override/KETE01.WED~
+COPY ~Archaic/areas/KETE02.WED~  ~override/KETE02.WED~
+COPY ~Archaic/areas/KETE03.WED~  ~override/KETE03.WED~
+COPY ~Archaic/areas/KETE04.WED~  ~override/KETE04.WED~
+COPY ~Archaic/areas/KETE05.WED~  ~override/KETE05.WED~
+COPY ~Archaic/areas/KETE06.WED~  ~override/KETE06.WED~
+COPY ~Archaic/areas/KETE01HT.BMP~  ~override/KETE01HT.BMP~
+COPY ~Archaic/areas/KETE01LM.BMP~  ~override/KETE01LM.BMP~
+COPY ~Archaic/areas/KETE01SR.BMP~  ~override/KETE01SR.BMP~
+COPY ~Archaic/areas/KETE02HT.BMP~  ~override/KETE02HT.BMP~
+COPY ~Archaic/areas/KETE02LM.BMP~  ~override/KETE02LM.BMP~
+COPY ~Archaic/areas/KETE02SR.BMP~  ~override/KETE02SR.BMP~
+COPY ~Archaic/areas/KETE03HT.BMP~  ~override/KETE03HT.BMP~
+COPY ~Archaic/areas/KETE03LM.BMP~  ~override/KETE03LM.BMP~
+COPY ~Archaic/areas/KETE03SR.BMP~  ~override/KETE03SR.BMP~
+COPY ~Archaic/areas/KETE04HT.BMP~  ~override/KETE04HT.BMP~
+COPY ~Archaic/areas/KETE04LM.BMP~  ~override/KETE04LM.BMP~
+COPY ~Archaic/areas/KETE04SR.BMP~  ~override/KETE04SR.BMP~
+COPY ~Archaic/areas/KETE05HT.BMP~  ~override/KETE05HT.BMP~
+COPY ~Archaic/areas/KETE05LM.BMP~  ~override/KETE05LM.BMP~
+COPY ~Archaic/areas/KETE05SR.BMP~  ~override/KETE05SR.BMP~
+COPY ~Archaic/areas/KETE06HT.BMP~  ~override/KETE06HT.BMP~
+COPY ~Archaic/areas/KETE06LM.BMP~  ~override/KETE06LM.BMP~
+COPY ~Archaic/areas/KETE06SR.BMP~  ~override/KETE06SR.BMP~
+
+ACTION_IF GAME_IS ~bg2ee eet~ THEN BEGIN
+
+COPY ~Archaic/ee/KETE01~  ~override~
+COPY ~Archaic/ee/KETE02~  ~override~
+COPY ~Archaic/ee/KETE03~  ~override~
+COPY ~Archaic/ee/KETE04~  ~override~
+COPY ~Archaic/ee/KETE05~  ~override~
+COPY ~Archaic/ee/KETE06~  ~override~
+
+END ELSE BEGIN 
+
+COPY ~Archaic/areas/KETE01.MOS~  ~override/KETE01.MOS~
+COPY ~Archaic/areas/KETE02.MOS~  ~override/KETE02.MOS~
+COPY ~Archaic/areas/KETE03.MOS~  ~override/KETE03.MOS~
+COPY ~Archaic/areas/KETE04.MOS~  ~override/KETE04.MOS~
+COPY ~Archaic/areas/KETE05.MOS~  ~override/KETE05.MOS~
+COPY ~Archaic/areas/KETE06.MOS~  ~override/KETE06.MOS~
+COPY ~Archaic/areas/KETE01.TIS~  ~override/KETE01.TIS~
+COPY ~Archaic/areas/KETE02.TIS~  ~override/KETE02.TIS~
+COPY ~Archaic/areas/KETE03.TIS~  ~override/KETE03.TIS~
+COPY ~Archaic/areas/KETE04.TIS~  ~override/KETE04.TIS~
+COPY ~Archaic/areas/KETE05.TIS~  ~override/KETE05.TIS~
+COPY ~Archaic/areas/KETE06.TIS~  ~override/KETE06.TIS~
+
+END
+
+COPY ~Archaic/bams~  ~override~
+
+ACTION_IF GAME_IS ~BG2EE EET~ THEN BEGIN
+
+COPY ~Archaic/ee/KTYMDES.BAM~  ~override/KTYMDES.BAM~
+COPY ~Archaic/ee/KTAFDES.BAM~  ~override/KTAFDES.BAM~
+COPY ~Archaic/ee/KTMLDES.BAM~  ~override/KTMLDES.BAM~
+COPY ~Archaic/ee/KTJTDES.BAM~  ~override/KTJTDES.BAM~
+COPY ~Archaic/ee/KTNPDES.BAM~  ~override/KTNPDES.BAM~
+COPY ~Archaic/ee/KTDNDES.BAM~  ~override/KTDNDES.BAM~
+COPY ~Archaic/ee/KTHBDES.BAM~  ~override/KTHBDES.BAM~
+COPY ~Archaic/ee/KTJZDES.BAM~  ~override/KTJZDES.BAM~
+COPY ~Archaic/ee/KTZYDES.BAM~  ~override/KTZYDES.BAM~
+COPY ~Archaic/ee/KTKYDES.BAM~  ~override/KTKYDES.BAM~
+COPY ~Archaic/ee/KTDGDES.BAM~  ~override/KTDGDES.BAM~
+COPY ~Archaic/ee/KTMGDES.BAM~  ~override/KTMGDES.BAM~
+COPY ~Archaic/ee/KTKFDES.BAM~  ~override/KTKFDES.BAM~
+COPY ~Archaic/ee/KTJBDES.BAM~  ~override/KTJBDES.BAM~
+
+END
+
+COMPILE EVALUATE_BUFFER
+
+~Archaic/SCRIPTS/KETE01.baf~
+~Archaic/SCRIPTS/KETE02.baf~
+~Archaic/SCRIPTS/KETE03.baf~
+~Archaic/SCRIPTS/KETE04.baf~
+~Archaic/SCRIPTS/KETE05.baf~
+~Archaic/SCRIPTS/KETE06.baf~
+~Archaic/SCRIPTS/KTIF01.baf~
+~Archaic/SCRIPTS/KTIF02.baf~
+~Archaic/SCRIPTS/KTIF03.baf~
+~Archaic/SCRIPTS/KTIF04.baf~
+~Archaic/SCRIPTS/KTIF05.baf~
+~Archaic/SCRIPTS/KTIF06.baf~
+~Archaic/SCRIPTS/KTIF07.baf~
+~Archaic/SCRIPTS/KTIF08.baf~
+~Archaic/SCRIPTS/KTIF09.baf~
+~Archaic/SCRIPTS/KTIF10.baf~
+~Archaic/SCRIPTS/KTIF11.baf~
+~Archaic/SCRIPTS/KTIF12.baf~
+~Archaic/SCRIPTS/KTIF13.baf~
+~Archaic/SCRIPTS/KTIF14.baf~
+~Archaic/SCRIPTS/KTIF15.baf~
+~Archaic/SCRIPTS/KTIF16.baf~
+~Archaic/SCRIPTS/KTIF17.baf~
+~Archaic/SCRIPTS/KTIF18.baf~
+~Archaic/SCRIPTS/KTIF19.baf~
+~Archaic/SCRIPTS/KTYYZHC.baf~
+~Archaic/SCRIPTS/KTYYZHD.baf~
+~Archaic/SCRIPTS/KTMANDY.baf~
+~Archaic/SCRIPTS/KTLAGRE.baf~
+~Archaic/SCRIPTS/KTYONGS.baf~
+~Archaic/SCRIPTS/KTGUWES.baf~
+~Archaic/SCRIPTS/KTXIMAO.baf~
+~Archaic/SCRIPTS/KTWSJBN.baf~
+~Archaic/SCRIPTS/KTCUTA1.baf~
+~Archaic/SCRIPTS/KTCUTA2.baf~
+~Archaic/SCRIPTS/KTCUTA3.baf~
+~Archaic/SCRIPTS/KTCUTA4.baf~
+~Archaic/SCRIPTS/KTCUTA5.baf~
+~Archaic/SCRIPTS/KTCUTA6.baf~
+~Archaic/SCRIPTS/KTCUTA7.baf~
+~Archaic/SCRIPTS/KTCUTA8.baf~
+~Archaic/SCRIPTS/KTCUTA9.baf~
+~Archaic/SCRIPTS/KTCUTB1.baf~
+~Archaic/SCRIPTS/KTCUTB2.baf~
+~Archaic/SCRIPTS/KTCUTB3.baf~
+~Archaic/SCRIPTS/KTCUTB4.baf~
+~Archaic/SCRIPTS/KTCUTB5.baf~
+~Archaic/SCRIPTS/KTCUTB6.baf~
+~Archaic/SCRIPTS/KTCUTB7.baf~
+
+
+EXTEND_BOTTOM ~AR0334.bcs~ ~Archaic/scripts/AR0334.baf~ EVALUATE_BUFFER
+EXTEND_BOTTOM ~AR0400.bcs~ ~Archaic/scripts/AR0400.baf~ EVALUATE_BUFFER
+EXTEND_BOTTOM ~AR0700.bcs~ ~Archaic/scripts/AR0700.baf~ EVALUATE_BUFFER
+EXTEND_BOTTOM ~AR0800.bcs~ ~Archaic/scripts/AR0800.baf~ EVALUATE_BUFFER
+EXTEND_BOTTOM ~AR0807.bcs~ ~Archaic/scripts/AR0807.baf~ EVALUATE_BUFFER
+EXTEND_BOTTOM ~AR1000.bcs~ ~Archaic/scripts/AR1000.baf~ EVALUATE_BUFFER
+EXTEND_BOTTOM ~Baldur.bcs~ ~Archaic/scripts/Baldur.baf~ EVALUATE_BUFFER
+
+
+COPY_EXISTING ~ar0807.are~ ~override~
+WRITE_ASCII 0x94 ~AR0807~
+BUT_ONLY_IF_IT_CHANGES
+
+
+COMPILE ~Archaic/Dialogues/ktugno1.d~
+COMPILE ~Archaic/Dialogues/ktugno2.d~
+COMPILE ~Archaic/Dialogues/ktugno3.d~
+COMPILE ~Archaic/Dialogues/ktugno4.d~
+COMPILE ~Archaic/Dialogues/ktugno5.d~
+
+COMPILE EVALUATE_BUFFER
+
+        ~Archaic/Dialogues/ktblock.d~
+        ~Archaic/Dialogues/ktlagre.d~
+        ~Archaic/Dialogues/ktmandy.d~
+        ~Archaic/Dialogues/ktmands.d~
+        ~Archaic/Dialogues/ktjifus.d~
+        ~Archaic/Dialogues/ktyuanw.d~
+        ~Archaic/Dialogues/ktyongr.d~
+        ~Archaic/Dialogues/ktfangd.d~
+        ~Archaic/Dialogues/ktguwen.d~
+        ~Archaic/Dialogues/ktjiang.d~
+        ~Archaic/Dialogues/ktnvgui.d~
+        ~Archaic/Dialogues/ktweish.d~
+        ~Archaic/Dialogues/ktweis1.d~
+        ~Archaic/Dialogues/ktchush.d~
+        ~Archaic/Dialogues/ktmaoer.d~
+        ~Archaic/Dialogues/ktliuya.d~
+        ~Archaic/Dialogues/ktfashi.d~
+        ~Archaic/Dialogues/ktnvair.d~
+        ~Archaic/Dialogues/ktmaiha.d~
+        ~Archaic/Dialogues/ktwalun.d~
+
+ACTION_IF GAME_IS ~SOA TOB BGT~ THEN BEGIN
+
+COPY ~Archaic/bmp/MPAL256.bmp~   ~override~
+COPY ~Archaic/bmp/MPALETTE.bmp~  ~override~
+COPY ~Archaic/bmp/RANGES12.bmp~  ~override~
+
+END
+
+ACTION_IF GAME_IS ~BG2EE EET~ THEN BEGIN
+
+COPY ~Archaic/portraits/enhanced/ktmandy.bmp~ ~override~
+COPY ~Archaic/portraits/enhanced/ktblock.bmp~ ~override~
+COPY ~Archaic/portraits/enhanced/ktguwen.bmp~ ~override~
+COPY ~Archaic/portraits/enhanced/ktyongr.bmp~ ~override~
+COPY ~Archaic/portraits/enhanced/ktwalun.bmp~ ~override~
+
+END ELSE BEGIN 
+
+COPY ~Archaic/portraits/vanilla/ktmandy.bmp~ ~override~
+COPY ~Archaic/portraits/vanilla/ktblock.bmp~ ~override~
+COPY ~Archaic/portraits/vanilla/ktguwen.bmp~ ~override~
+COPY ~Archaic/portraits/vanilla/ktyongr.bmp~ ~override~
+COPY ~Archaic/portraits/vanilla/ktwalun.bmp~ ~override~
+
+END
+
+COPY ~Archaic/creatures/ktblock.cre~ ~override~
+  SAY NAME1 @1 
+  SAY NAME2 @1 
+
+COPY ~Archaic/creatures/ktmandy.cre~ ~override~
+  SAY NAME1 @2 
+  SAY NAME2 @2 
+
+COPY ~Archaic/creatures/ktlagre.cre~ ~override~
+  SAY NAME1 @3 
+  SAY NAME2 @3 
+
+COPY ~Archaic/creatures/ktjifus.cre~ ~override~
+  SAY NAME1 @6
+  SAY NAME2 @6
+
+COPY ~Archaic/creatures/ktmands.cre~ ~override~
+  SAY NAME1 @7 
+  SAY NAME2 @7
+
+COPY ~Archaic/creatures/ktyuanw.cre~ ~override~
+  SAY NAME1 @8
+  SAY NAME2 @8
+
+COPY ~Archaic/creatures/ktdaemo.cre~ ~override~
+  SAY NAME1 @9
+  SAY NAME2 @9
+
+COPY ~Archaic/creatures/ktyinyi.cre~ ~override~
+  SAY NAME1 @10
+  SAY NAME2 @10
+
+COPY ~Archaic/creatures/ktyongr.cre~ ~override~
+  SAY NAME1 @11
+  SAY NAME2 @11
+
+COPY ~Archaic/creatures/ktfangd.cre~ ~override~
+  SAY NAME1 @12
+  SAY NAME2 @12
+
+COPY ~Archaic/creatures/ktguwen.cre~ ~override~
+  SAY NAME1 @14
+  SAY NAME2 @14
+
+COPY ~Archaic/creatures/ktjiang.cre~ ~override~
+  SAY NAME1 @15
+  SAY NAME2 @15
+
+COPY ~Archaic/creatures/ktnvgui.cre~ ~override~
+  SAY NAME1 @16
+  SAY NAME2 @16
+
+COPY ~Archaic/creatures/ktweish.cre~ ~override~
+  SAY NAME1 @17
+  SAY NAME2 @17
+
+COPY ~Archaic/creatures/ktchush.cre~ ~override~
+  SAY NAME1 @18
+  SAY NAME2 @18
+
+COPY ~Archaic/creatures/ktmaoer.cre~ ~override~
+  SAY NAME1 @19
+  SAY NAME2 @19
+
+COPY ~Archaic/creatures/kttoumi.cre~ ~override~
+
+COPY ~Archaic/creatures/ktfashi.cre~ ~override~
+  SAY NAME1 @26
+  SAY NAME2 @26
+
+COPY ~Archaic/creatures/ktnvair.cre~ ~override~
+  SAY NAME1 @27
+  SAY NAME2 @27
+
+COPY ~Archaic/creatures/ktmaiha.cre~ ~override~
+  SAY NAME1 @28
+  SAY NAME2 @28
+
+COPY ~Archaic/creatures/ktyiny2.cre~ ~override~
+  SAY NAME1 @29
+  SAY NAME2 @29
+
+COPY ~Archaic/creatures/ktweis1.cre~ ~override~
+  SAY NAME1 @30
+  SAY NAME2 @30
+
+COPY ~Archaic/creatures/ktwalun.cre~ ~override~
+  SAY NAME1 @31
+  SAY NAME2 @31
+
+COPY ~Archaic/creatures/ktguwe1.cre~ ~override~
+  SAY NAME1 @32
+  SAY NAME2 @32
+
+COPY ~Archaic/creatures/kthjumo.cre~ ~override~
+  SAY NAME1 @33
+  SAY NAME2 @33
+
+COPY ~Archaic/creatures/ktangel.cre~ ~override~
+  SAY NAME1 @34
+  SAY NAME2 @34
+
+COPY ~Archaic/creatures/ktnaba1.cre~ ~override~
+  SAY NAME1 @36
+  SAY NAME2 @36
+
+COPY ~Archaic/creatures/ktnaba2.cre~ ~override~
+  SAY NAME1 @36
+  SAY NAME2 @36
+
+COPY_EXISTING ~wilmat.cre~ ~override~
+WRITE_ASCII 0x280 ~wilmat~ #32
+BUT_ONLY_IF_IT_CHANGES
+
+
+ACTION_IF GAME_IS ~bg2ee eet~ THEN BEGIN
+  COPY ~Archaic/ee/ARHTXT.mos~  ~override~
+END ELSE BEGIN
+  COPY ~Archaic/textscreen/ARHTXT.mos~     ~override~
+END
+
+COPY ~Archaic/textscreen/ARHTXT.2da~ ~override~
+    REPLACE ~1001~ @99
+
+
+COPY ~Archaic/items/ktdongy.sto~ ~override/ktdongy.sto~
+SAY 0xc @13
+
+COPY ~Archaic/items/ktdacan.sto~ ~override/ktdacan.sto~
+SAY 0xc @20
+SAY 0xa4 @21
+SAY 0xb8 @22
+SAY 0xcc @23
+SAY 0xe0 @24
+SAY 0xf4 @25
+
+COPY ~Archaic/items/ktdacai.sto~ ~override/ktdacai.sto~
+SAY 0xc @20
+SAY 0xa4 @21
+SAY 0xb8 @22
+SAY 0xcc @23
+
+COPY ~Archaic/items/ktdaca2.sto~ ~override/ktdaca2.sto~
+SAY 0xc @35
+
+
+COPY ~Archaic/effect~  ~override~
+
+ACTION_IF GAME_IS ~SOA TOB BGT~ THEN BEGIN
+LOAD_TRA ~Archaic/translations/%LANGUAGE%/items.tra~
+INCLUDE ~%MOD_FOLDER%/lib/items.tpa~
+END
+
+ACTION_IF GAME_IS ~BG2EE EET~ THEN BEGIN
+LOAD_TRA ~Archaic/translations/%LANGUAGE%/items_ee.tra~
+INCLUDE ~%MOD_FOLDER%/lib/items_ee.tpa~
+END
+
+
+BEGIN @37
+REQUIRE_PREDICATE FILE_EXISTS ~override/ktsjian.itm~ ~必须安装核心组件~
+
+COPY ~Archaic/items/altweapon/ktsjian.itm~ ~override~
+  SAY NAME1 @86
+  SAY NAME2 @86
+  SAY DESC  @106

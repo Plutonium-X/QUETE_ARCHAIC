@@ -1,0 +1,44 @@
+IF
+Exists(Player1)
+Global("ktrenwu","GLOBAL",2)
+Global("ktarea03","AR0807",0)
+THEN
+RESPONSE #100
+CreateCreature("ktmandy",[445.300],2)
+SetGlobal("ktarea03","AR0807",1)
+Explore()
+Continue()
+END
+
+IF
+Global("ktguancai","AR0807",1)
+THEN
+RESPONSE #100
+ActionOverride("Container 1",CreateItem("ktqiyue",1,0,0))
+SetGlobal("ktguancai","AR0807",2)
+Continue()
+END
+
+IF
+NumDead("ktjifus",1)
+Global("ktsiwang","GLOBAL",0)
+Global("ktguancai","AR0807",4)
+THEN
+RESPONSE #100
+SetGlobal("ktrenwu","GLOBAL",3)
+SetGlobal("ktguancai","AR0807",5)
+AddJournalEntry(@10002,QUEST)
+Continue()
+END
+
+IF
+NumDead("ktmandy",1)
+Global("ktsiwang","GLOBAL",0)
+THEN
+RESPONSE #100
+SetGlobal("ktsiwang","GLOBAL",1)
+EraseJournalEntry(@10000)
+EraseJournalEntry(@10001)
+AddJournalEntry(@10055,QUEST_DONE)
+Continue()
+END

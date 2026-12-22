@@ -1,0 +1,8 @@
+IF
+Global("ktarea","AR0700",0)
+THEN
+RESPONSE #100
+SetGlobal("ktarea","AR0700",1)
+AddMapNote([4770.2850],@4)
+Continue()
+END

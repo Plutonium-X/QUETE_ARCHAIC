@@ -1,0 +1,225 @@
+BEGIN KTFASHI
+
+CHAIN IF~Global("ktfashi","GLOBAL",0)~THEN KTFASHI FS0
+	@0
+	=@1
+	END
+	IF ~~ THEN REPLY @2 GOTO FS1
+
+CHAIN KTFASHI FS1
+	@3
+	=@4
+	END
+	IF ~~ THEN REPLY @5 GOTO FS2
+	
+CHAIN KTFASHI FS2
+	@6
+	=@7
+	END
+	IF ~~ THEN REPLY @8 GOTO FS3
+
+CHAIN KTFASHI FS3
+	@9
+	=@10
+	END
+	IF ~~ THEN REPLY @11 GOTO FS4
+	
+CHAIN KTFASHI FS4
+	@12
+	=@13
+	END
+	IF ~~ THEN REPLY @14 GOTO FS5
+
+CHAIN KTFASHI FS5	
+	@15
+	=@16
+	END
+	IF ~~ THEN 	
+	DO ~SetGlobal("ktfashi","GLOBAL",1)
+		AddJournalEntry(@10030,QUEST)~
+EXIT	
+	
+CHAIN IF~Global("ktfashi","GLOBAL",1)~THEN KTFASHI FS6
+	@17
+	END
+	IF ~Global("ktfeidou","KETE06",1)~ THEN REPLY @77 GOTO KF1	
+	IF ~PartyHasItem("ktypzhi")~ THEN REPLY @30 GOTO FS10
+	IF ~~ THEN REPLY @18 GOTO FS7 
+	IF ~~ THEN REPLY @22 GOTO FS8 
+	IF ~~ THEN REPLY @26 GOTO FS9 
+
+CHAIN KTFASHI FS7
+	@19
+	=@20
+	=@21
+	END
+	IF ~~ THEN 
+EXIT
+
+CHAIN KTFASHI FS8
+	@23
+	=@24
+	=@25
+	END
+	IF ~~ THEN 
+EXIT
+
+CHAIN KTFASHI FS9
+	@27
+	=@28
+	=@29
+	END
+	IF ~~ THEN 
+EXIT
+
+CHAIN KTFASHI FS10
+	@31
+	END
+	IF ~~ THEN REPLY @32 GOTO FS10.1  
+	IF ~~ THEN REPLY @33 GOTO FS10.1  
+
+CHAIN KTFASHI FS10.1
+	@34
+	=@35
+	END
+	IF ~~ THEN REPLY @36 GOTO FS11  
+
+CHAIN KTFASHI FS11
+	@37
+	=@38
+	=@39
+	END
+	IF ~~ THEN 
+	DO ~TakePartyItemNum("ktypzhi",1)	
+		DestroyItem("ktypzhi") 
+		AddJournalEntry(@10031,QUEST)
+		SetGlobal("ktfashi","GLOBAL",2)~
+EXIT
+
+CHAIN IF~Global("ktfashi","GLOBAL",2)~THEN KTFASHI FS12
+	@40
+	END
+	IF ~Global("ktfeidou","KETE06",1)~ THEN REPLY @77 GOTO KF1
+	IF ~~ THEN REPLY @41 GOTO FS13	
+	IF ~~ THEN REPLY @18 GOTO FS7 
+	IF ~~ THEN REPLY @22 GOTO FS8 
+
+CHAIN KTFASHI FS13
+	@42
+	=@43
+	END
+	IF ~~ THEN REPLY @44 GOTO FS14  
+
+CHAIN KTFASHI FS14
+	@45
+	=@46
+	END
+	IF ~~ THEN REPLY @47 GOTO FS15   
+	IF ~~ THEN REPLY @48 GOTO FS15
+
+CHAIN KTFASHI FS15
+	@49
+	=@50
+	=@51
+	END
+	IF ~~ THEN REPLY @52 GOTO FS16    
+
+CHAIN KTFASHI FS16
+	@53
+	END
+	IF ~~ THEN 
+	DO ~AddJournalEntry(@10032,QUEST)
+		SetGlobal("ktfashi","GLOBAL",3)
+		GiveItemCreate("ktypzh1",Player1,1,0,0)~
+EXIT
+
+CHAIN IF~Global("ktfashi","GLOBAL",3)~THEN KTFASHI FS17
+	@54
+	END
+	IF ~Global("ktfeidou","KETE06",1)~ THEN REPLY @77 GOTO KF1
+	IF ~Global("ktyumaobi","GLOBAL",5)~ THEN REPLY @58 GOTO FS19	
+	IF ~Global("ktyumaobi","GLOBAL",3)~ THEN REPLY @55 GOTO FS18
+	IF ~~ THEN REPLY @18 GOTO FS7 
+	IF ~~ THEN REPLY @22 GOTO FS8 
+
+CHAIN KTFASHI FS18
+	@56
+	=@57
+	END
+	IF ~~ THEN 
+EXIT
+
+CHAIN KTFASHI FS19
+	@59
+	END
+	IF ~~ THEN REPLY @60 GOTO FS20  
+
+CHAIN KTFASHI FS20
+	@61
+	END
+	IF ~~ THEN REPLY @62 GOTO FS21  
+
+CHAIN KTFASHI FS21
+	@63
+	END
+	IF ~~ THEN REPLY @64 GOTO FS22  
+
+CHAIN KTFASHI FS22
+	@65
+	=@66
+	=@67
+	END
+	IF ~~ THEN 
+	DO ~SetGlobal("ktfashi","GLOBAL",4)
+		GiveItemCreate("ktdango",Player1,1,0,0)	
+		AddExperienceParty(2500)
+		EraseJournalEntry(@10030)	
+		EraseJournalEntry(@10031)		
+		EraseJournalEntry(@10032)
+		AddJournalEntry(@10033,QUEST_DONE)~
+EXIT
+
+CHAIN IF~Global("ktfashi","GLOBAL",4)~THEN KTFASHI FS23
+	@68
+	END
+	IF ~Global("ktfeidou","KETE06",1)~ THEN REPLY @77 GOTO KF1
+	IF ~~ THEN REPLY @69 GOTO FS24
+	IF ~~ THEN REPLY @18 GOTO FS7 
+	IF ~~ THEN REPLY @22 GOTO FS8 
+
+CHAIN KTFASHI FS24
+	@70
+	=@71
+	=@72
+	=@73
+	END
+	IF ~~ THEN REPLY @74 GOTO FS25
+
+CHAIN KTFASHI FS25
+	@75
+	=@76
+	END
+	IF ~~ THEN 
+EXIT
+
+CHAIN KTFASHI KF1
+	@78
+	=@79
+	END
+	IF ~~ THEN REPLY @80 GOTO KF2
+
+CHAIN KTFASHI KF2
+	@81
+	END
+	IF ~~ THEN REPLY @82 GOTO KF3
+
+CHAIN KTFASHI KF3
+	@83
+	=@84
+	=@85
+	END
+	IF ~~ THEN 
+	DO ~SetGlobal("ktfeidou","KETE06",2)
+		GiveItemCreate("ktkadou",Player1,1,0,0)~
+EXIT		
+	

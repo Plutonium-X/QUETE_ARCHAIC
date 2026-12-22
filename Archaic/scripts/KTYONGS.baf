@@ -1,0 +1,70 @@
+IF
+Detect([PC])
+Global("KTDisplay","KETE01",0)
+THEN
+RESPONSE #100
+SetGlobal("KTDisplay","KETE01",1)
+DisplayStringHead(Myself,@123)
+Continue()
+END
+
+IF
+Detect([PC])
+Global("KTDisplay","KETE01",1)
+Delay(5)
+THEN
+RESPONSE #100
+SetGlobal("KTDisplay","KETE01",2)
+Continue()
+END
+
+IF
+Detect([PC])
+Global("KTDisplay","KETE01",2)
+THEN
+RESPONSE #100
+SetGlobal("KTDisplay","KETE01",3)
+DisplayStringHead(Myself,@124)
+Continue()
+END
+
+IF
+Detect([PC])
+Global("KTDisplay","KETE01",3)
+Delay(5)
+THEN
+RESPONSE #100
+SetGlobal("KTDisplay","KETE01",4)
+Continue()
+END
+
+IF
+Detect([PC])
+Global("KTDisplay","KETE01",4)
+THEN
+RESPONSE #100
+SetGlobal("KTDisplay","KETE01",5)
+DisplayStringHead(Myself,@125)
+Continue()
+END
+
+IF
+Detect([PC])
+Global("KTDisplay","KETE01",5)
+Delay(5)
+THEN
+RESPONSE #100
+SetGlobal("KTDisplay","KETE01",0)
+Continue()
+END
+
+IF
+Global("ktyongren","GLOBAL",10)
+Global("ktrenwu","GLOBAL",26)
+See([PC])
+THEN
+RESPONSE #100
+SetGlobal("ktrenwu","GLOBAL",27)
+StartDialogueNoSet(Player1)
+Continue()
+END

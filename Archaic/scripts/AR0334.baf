@@ -1,0 +1,127 @@
+IF
+  Global("ktCromwellcg","GLOBAL",1)
+  Global("ForgeStuff","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ktCromwellcg","GLOBAL",0)
+    SetGlobal("ForgeStuff","GLOBAL",0)
+    TakePartyItemNum("ktanfen",5)
+    TakePartyItemNum("ktqifen",5)
+    TakePartyItemNum("ktchang",1)
+    DestroyItem("ktanfen") 	
+    DestroyItem("ktanfen") 	
+    DestroyItem("ktanfen") 	
+    DestroyItem("ktanfen") 
+    DestroyItem("ktanfen") 
+    DestroyItem("ktqifen") 	
+    DestroyItem("ktqifen") 	
+    DestroyItem("ktqifen") 	
+    DestroyItem("ktqifen") 
+    DestroyItem("ktqifen")
+    DestroyItem("ktchang") 	
+    GiveItemCreate("ktchagg",Player1,1,0,0)
+    SetGlobal("ForgeItem","GLOBAL",1) 
+    ActionOverride("wsmith01",StartDialogueNoSet([PC]))
+END
+
+
+IF
+  Global("ktCromwellwd","GLOBAL",1)
+  Global("ForgeStuff","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ktCromwellwd","GLOBAL",0)
+    SetGlobal("ForgeStuff","GLOBAL",0)
+    TakePartyItemNum("ktanfen",5)
+    TakePartyItemNum("ktqifen",5)
+    TakePartyItemNum("ktwudao",1)	
+    DestroyItem("ktanfen") 
+    DestroyItem("ktanfen") 	
+    DestroyItem("ktanfen") 	
+    DestroyItem("ktanfen") 
+    DestroyItem("ktanfen") 
+    DestroyItem("ktqifen") 
+    DestroyItem("ktqifen") 
+    DestroyItem("ktqifen") 	
+    DestroyItem("ktqifen") 
+    DestroyItem("ktqifen")
+    DestroyItem("ktwudao")	
+    GiveItemCreate("ktwudaa",Player1,1,0,0)
+    SetGlobal("ForgeItem","GLOBAL",1) 
+    ActionOverride("wsmith01",StartDialogueNoSet([PC]))
+END
+
+
+IF
+  Global("ktCromwellzj","GLOBAL",1)
+  Global("ForgeStuff","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ktCromwellzj","GLOBAL",0)
+    SetGlobal("ForgeStuff","GLOBAL",0)
+    TakePartyItemNum("ktanfen",5)
+    TakePartyItemNum("ktqifen",5)
+    TakePartyItemNum("kthalbj",1)	
+    DestroyItem("ktanfen") 
+    DestroyItem("ktanfen") 	
+    DestroyItem("ktanfen") 	
+    DestroyItem("ktanfen") 
+    DestroyItem("ktanfen") 
+    DestroyItem("ktqifen") 
+    DestroyItem("ktqifen") 
+    DestroyItem("ktqifen") 	
+    DestroyItem("ktqifen") 
+    DestroyItem("ktqifen")
+    DestroyItem("kthalbj")	
+    GiveItemCreate("kthalbb",Player1,1,0,0)
+    SetGlobal("ForgeItem","GLOBAL",1) 
+    ActionOverride("wsmith01",StartDialogueNoSet([PC]))
+END
+
+
+IF
+  Global("ktCromwellsz","GLOBAL",1)
+  Global("ForgeStuff","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ktCromwellsz","GLOBAL",0)
+    SetGlobal("ForgeStuff","GLOBAL",0)
+    TakePartyItemNum("ktanfen",5)
+    TakePartyItemNum("ktqifen",5)
+    TakePartyItemNum("ktshouz",1)
+    DestroyItem("ktanfen") 
+    DestroyItem("ktanfen")  
+    DestroyItem("ktanfen") 
+    DestroyItem("ktanfen") 
+    DestroyItem("ktanfen")	
+    DestroyItem("ktqifen") 	
+    DestroyItem("ktqifen")	
+    DestroyItem("ktqifen")	
+    DestroyItem("ktqifen")
+    DestroyItem("ktqifen")
+    DestroyItem("ktshouz")	
+    GiveItemCreate("ktshouu",Player1,1,0,0)
+    SetGlobal("ForgeItem","GLOBAL",1) 
+    ActionOverride("wsmith01",StartDialogueNoSet([PC]))
+END
+
+
+IF
+  Global("ktCromwellcz","GLOBAL",1)
+  Global("ForgeStuff","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("ktCromwellcz","GLOBAL",0)
+    SetGlobal("ForgeStuff","GLOBAL",0)
+    TakePartyItemNum("ktyofen",5)
+    TakePartyItemNum("ktdingc",1)	
+    DestroyItem("ktyofen") 
+    DestroyItem("ktyofen") 	
+    DestroyItem("ktyofen") 	
+    DestroyItem("ktyofen") 
+    DestroyItem("ktyofen")
+    DestroyItem("ktdingc")	
+    GiveItemCreate("ktding2",Player1,1,0,0)
+    SetGlobal("ForgeItem","GLOBAL",1) 
+    ActionOverride("wsmith01",StartDialogueNoSet([PC]))
+END

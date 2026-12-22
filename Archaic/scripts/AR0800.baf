@@ -1,0 +1,19 @@
+IF
+Global("ktarea02","AR0800",0)
+Global("ktrenwu","GLOBAL",2)
+THEN
+RESPONSE #100
+SetGlobal("ktarea02","AR0800",1)
+AddMapNote([2300.990],@5)
+Continue()
+END
+
+IF
+Global("ktrenwu","GLOBAL",3)
+Global("ktarea02","AR0800",1)
+THEN
+RESPONSE #100
+CreateCreature("ktmands",[1854.2085],2)
+SetGlobal("ktarea02","AR0800",2)
+Continue()
+END

@@ -1,0 +1,112 @@
+IF
+Killed([ANYONE])
+THEN
+RESPONSE #100
+SetInterrupt(FALSE)
+ReallyForceSpell(LastTrigger,MAKE_SHADOW)
+SetInterrupt(TRUE)
+Continue()
+END
+
+IF
+See(NearestEnemyOf(Myself))
+THEN
+RESPONSE #100
+ReallyForceSpell(NearestEnemyOf(Myself),SHADOW_DRAIN)
+Continue()
+END
+
+IF
+Global("pwstun","LOCALS",0)
+See(NearestEnemyOf(Myself))
+THEN
+RESPONSE #100
+SetGlobal("pwstun","LOCALS",1)
+SpellNoDec(NearestEnemyOf(Myself),WIZARD_SYMBOL_STUN)
+Continue()
+END
+
+IF
+Global("spellstrike","LOCALS",0)
+OR(2)
+See(NearestEnemyOfType([0.0.0.MAGE_ALL]))
+See(NearestEnemyOfType([0.0.0.CLERIC_ALL]))
+THEN
+RESPONSE #100
+ReallyForceSpell(LastSeenBy(Myself),WIZARD_SPELL_STRIKE) 
+SetGlobal("spellstrike","LOCALS",1)
+Continue()
+END
+
+IF
+Global("silence","LOCALS",0)
+OR(2)
+See(NearestEnemyOfType([0.0.0.MAGE_ALL]))
+See(NearestEnemyOfType([0.0.0.CLERIC_ALL]))
+!Range(LastSeenBy(Myself),15)
+THEN
+RESPONSE #100
+SetGlobal("silence","LOCALS",1)
+SpellNoDec(LastSeenBy(Myself),CLERIC_SILENCE_15_FOOT) 
+Continue()
+END
+
+IF
+See(NearestEnemyOf(Myself))
+CheckStatLT(Myself,1,STONESKINS)
+HitBy([ANYONE],CRUSHING)
+HPPercentLT(Myself,25)
+!Dead("yself)")
+Global("Prep2","LOCALS",0)
+THEN
+RESPONSE #100
+DisplayString(Myself,40199)
+ApplySpell(Myself,WIZARD_MIRROR_IMAGE)
+DisplayString(Myself,3302) 
+ApplySpell(Myself,WIZARD_SPELL_TURNING)
+DisplayString(Myself,40240)
+ApplySpell(Myself,NPC_BLADE_BARRIER)
+SetGlobal("Prep2","LOCALS",1)
+Continue()
+END
+
+IF
+See(NearestEnemyOf(Myself))
+Global("finger","LOCALS",0)
+THEN
+RESPONSE #100
+SpellNoDec(NearestEnemyOf(Myself),WIZARD_CHROMATIC_ORB) 
+SetGlobal("finger","LOCALS",1)
+Continue()
+END
+
+IF
+See(NearestEnemyOf(Myself))
+!HasBounceEffects(LastSeenBy(Myself))
+Global("finger","LOCALS",1)
+THEN
+RESPONSE #100
+SpellNoDec(NearestEnemyOf(Myself),WIZARD_FINGER_OF_DEATH)
+SetGlobal("finger","LOCALS",2)
+Continue()
+END
+
+IF
+HPPercentLT(Myself,40)
+Global("CuredSelf","LOCALS",0)
+THEN
+RESPONSE #100
+ForceSpell(Myself,CLERIC_CURE_CRITICAL_WOUNDS)
+SetGlobal("CuredSelf","LOCALS",1)
+Continue()
+END
+
+IF
+Die()
+THEN
+RESPONSE #100
+ReallyForceSpellDead(Myself,ILLUSION_DEATH)  // SPIN835.SPL (No such index)
+Wait(1)
+DestroySelf()
+Continue()
+END

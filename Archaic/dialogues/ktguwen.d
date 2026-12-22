@@ -1,0 +1,222 @@
+BEGIN KTGUWEN
+
+CHAIN IF~Global("ktguwen","GLOBAL",1)~THEN KTGUWEN GW0
+	@0
+	END
+	IF ~~ THEN REPLY @1 GOTO GW1
+	IF ~~ THEN REPLY @2 GOTO GW1.1
+	IF ~~ THEN REPLY @3 GOTO GW1.2
+	
+CHAIN KTGUWEN GW1
+	@4
+	=@5
+	END	
+	IF ~~ THEN REPLY @6 GOTO GW2 	
+	IF ~~ THEN REPLY @7 GOTO GW2 		
+
+CHAIN KTGUWEN GW1.1
+	@12
+	=@13
+	END	
+	IF ~~ THEN REPLY @6 GOTO GW2
+	IF ~~ THEN REPLY @7 GOTO GW2	
+
+CHAIN KTGUWEN GW1.2
+	@14
+	=@5
+	END	
+	IF ~~ THEN REPLY @6 GOTO GW2
+	IF ~~ THEN REPLY @7 GOTO GW2
+
+CHAIN KTGUWEN GW2
+	@8
+	=@9
+	END
+	IF ~~ THEN REPLY @10 GOTO GW2.1	
+	IF ~~ THEN REPLY @11 GOTO GW2.2 	
+
+CHAIN KTGUWEN GW2.1
+	@15
+	END
+	IF ~~ THEN REPLY @11 GOTO GW2.2 	
+
+CHAIN KTGUWEN GW2.2
+	@16
+	=@17
+	END
+	IF ~~ THEN REPLY @18 GOTO GW3	
+
+CHAIN KTGUWEN GW3
+	@19
+	END
+	IF ~~ THEN 
+	DO ~AddJournalEntry(@10020,QUEST)
+		MoveToPointNoInterrupt([900.700])
+		DestroySelf()~
+EXIT
+
+CHAIN IF~Global("ktguwen","GLOBAL",2)~THEN KTGUWEN GW4
+	@20
+	== KTMANDY @21
+	== KTGUWEN @22
+	== KTMANDY @23
+	== KTGUWEN @24
+	== KTMANDY @25
+	== KTGUWEN @26
+	END
+	IF ~~ THEN 
+	DO ~SetGlobal("ktguwen","GLOBAL",3)
+		SetGlobal("ktmandy","GLOBAL",1)~
+EXIT
+
+CHAIN IF~Global("ktguwen","GLOBAL",3)~THEN KTGUWEN GW5	
+	@27
+	END
+	IF ~~ THEN REPLY @28 GOTO GW6	
+	IF ~~ THEN REPLY @35 GOTO GW8	
+	IF ~Global("ktanhao","GLOBAL",1)~ THEN REPLY @39 GOTO GW9	
+	IF ~GlobalGT("ktanhao","GLOBAL",1)~ THEN REPLY @56 GOTO GW13
+
+CHAIN KTGUWEN GW6	
+	@29
+	=@30
+	END
+	IF ~~ THEN REPLY @31 GOTO GW7 	
+	IF ~~ THEN REPLY @32 GOTO GW7 	
+
+CHAIN KTGUWEN GW7		
+	@33
+	=@34
+	END
+	IF ~~ THEN 
+EXIT	
+
+CHAIN KTGUWEN GW8
+	@36
+	=@37
+	=@38
+	END
+	IF ~~ THEN 
+EXIT	
+
+CHAIN KTGUWEN GW9	
+	@40
+	=@41
+	=@42
+	END
+	IF ~~ THEN REPLY @43 GOTO GW10 	 	
+	IF ~~ THEN REPLY @44 GOTO GW10 		
+	IF ~~ THEN REPLY @45 GOTO GW10	
+
+CHAIN KTGUWEN GW10
+	@46
+	=@47
+	=@48
+	END
+	IF ~~ THEN REPLY @49 GOTO GW11 	  	
+
+CHAIN KTGUWEN GW11	
+	@50
+	=@51
+	END
+	IF ~~ THEN REPLY @52 GOTO GW12 		
+
+CHAIN KTGUWEN GW12		
+	@53
+	=@54
+	=@55
+	END
+	IF ~~ THEN 
+	DO ~SetGlobal("ktanhao","GLOBAL",2)
+		AddJournalEntry(@10042,QUEST)~
+EXIT	
+
+CHAIN KTGUWEN GW13	
+	@57
+	=@58
+	=@59
+	END
+	IF ~~ THEN 
+EXIT	
+
+CHAIN IF~Global("ktguwen","GLOBAL",5)~THEN KTGUWEN GW14
+	@60
+	END
+	IF ~~ THEN REPLY @61 GOTO GW15		
+
+CHAIN KTGUWEN GW15	
+	@62
+	=@63
+	END
+	IF ~~ THEN 
+	DO ~SetGlobal("ktguwen","GLOBAL",3)
+		SetGlobal("ktanhao","GLOBAL",6)
+		AddJournalEntry(@10047,QUEST)
+		GiveItemCreate("ktmiyao",Player1,1,0,0)~
+EXIT	
+
+CHAIN IF~Global("ktguwen","GLOBAL",6)~THEN KTGUWEN ZD1
+	@64
+	END
+	IF ~~ THEN REPLY @65 GOTO ZD2	 	
+	IF ~~ THEN REPLY @66 GOTO ZD2	 	
+
+CHAIN KTGUWEN ZD2	
+	@67
+	END
+	IF ~~ THEN REPLY @68 GOTO ZD3	
+
+CHAIN KTGUWEN ZD3	
+	@69
+	=@70
+	END
+	IF ~~ THEN REPLY @71 GOTO ZD4	
+
+CHAIN KTGUWEN ZD4	
+	@72
+	END
+	IF ~~ THEN REPLY @73 GOTO ZD5 	
+	IF ~~ THEN REPLY @74 GOTO ZD5 	
+
+CHAIN KTGUWEN ZD5		
+	@75
+	=@76
+	=@77
+	END
+	IF ~Global("ktjieju","GLOBAL",1)~ THEN REPLY @78 GOTO ZD6
+	IF ~Global("ktjieju","GLOBAL",2)~ THEN REPLY @78 GOTO ZD7	
+
+CHAIN KTGUWEN ZD7		
+	@79
+	=@80
+	END
+	IF ~~ THEN REPLY @81 GOTO ZD7.1	
+
+CHAIN KTGUWEN ZD7.1	
+	@82
+	=@83
+	=@84
+	END
+	IF ~~ THEN 	
+	DO ~SetGlobal("ktguwen","GLOBAL",7)	
+		ChangeEnemyAlly("ktguwen",ENEMY)
+		ActionOverride("ktguwen",ReallyForceSpell("ktguwen",CLERIC_REGENERATE))~
+EXIT
+
+CHAIN KTGUWEN ZD6	
+	@79
+	=@85
+	END
+	IF ~~ THEN REPLY @81 GOTO ZD6.1	
+
+CHAIN KTGUWEN ZD6.1
+	@82
+	=@83
+	=@86
+	END
+	IF ~~ THEN 	
+	DO ~SetGlobal("ktguwen","GLOBAL",7)		
+		StartCutSceneMode()
+		StartCutScene("KTCUTB2")~
+EXIT
+	

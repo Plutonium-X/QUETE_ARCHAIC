@@ -1,0 +1,159 @@
+BEGIN KTNVGUI
+
+CHAIN IF~Global("ktnvgui","GLOBAL",0)~THEN KTNVGUI NG0
+	@0
+	=@1
+	END
+	IF ~~ THEN REPLY @2 GOTO NG1
+
+CHAIN KTNVGUI NG1
+	@3
+	=@4
+	END
+	IF ~~ THEN REPLY @5 GOTO NG2
+	
+CHAIN KTNVGUI NG2
+	@6
+	END
+	IF ~~ THEN REPLY @7 GOTO NG3
+	IF ~~ THEN REPLY @8 GOTO NG3
+	
+CHAIN KTNVGUI NG3
+	@9
+	=@10
+	=@11
+	END		
+	IF ~~ THEN REPLY @12 GOTO NG4
+	IF ~~ THEN REPLY @13 GOTO NG4.1
+	
+CHAIN KTNVGUI NG4
+	@14
+	END
+	IF ~~ THEN REPLY @13 GOTO NG4.1
+
+CHAIN KTNVGUI NG4.1
+	@15
+	=@16
+	=@17
+	END
+	IF ~~ THEN 
+	DO ~SetGlobal("ktnvgui","GLOBAL",1)~
+EXIT
+
+CHAIN IF~Global("ktnvgui","GLOBAL",1)~THEN KTNVGUI NG5
+	@18
+	END
+	IF ~GlobalLT("ktmaomi","GLOBAL",4)~ THEN REPLY @19 GOTO NG6
+	IF ~~ THEN REPLY @20 GOTO NG7	
+	IF ~~ THEN REPLY @21 GOTO NG8	
+	IF ~Global("ktyouhao","GLOBAL",1) CheckStatGT(Player1,17,CHR)~ THEN REPLY @57 GOTO NG12	
+	
+CHAIN KTNVGUI NG6	
+	@35
+	=@36
+	END
+	IF ~~ THEN REPLY @37 GOTO NG6.1 	
+
+CHAIN KTNVGUI NG6.1	
+	@38
+	=@39
+	END	
+	IF ~~ THEN REPLY @40 GOTO NG6.2	
+	IF ~~ THEN REPLY @41 GOTO NG6.2		
+
+CHAIN KTNVGUI NG6.2	
+	@42
+	END	
+	IF ~~ THEN REPLY @43 GOTO NG6.3	 	
+	
+CHAIN KTNVGUI NG6.3		
+	@44
+	END
+	IF ~~ THEN 
+	DO ~SetGlobal("ktnvgui","GLOBAL",2)
+		AddJournalEntry(@10023,QUEST)~
+EXIT
+	
+CHAIN KTNVGUI NG7	
+	@26
+	=@27
+	=@28
+	END
+	IF ~~ THEN REPLY @29 GOTO NG7.1	 	
+	
+CHAIN KTNVGUI NG7.1	
+	@30
+	=@31
+	END
+	IF ~~ THEN REPLY @32 GOTO NG7.2	 	
+
+CHAIN KTNVGUI NG7.2	
+	@33	
+	=@34
+	END
+	IF ~~ THEN
+EXIT	
+
+CHAIN KTNVGUI NG8
+	@22
+	=@23
+	END
+	IF ~~ THEN REPLY @24 GOTO NG8.1	 	
+
+CHAIN KTNVGUI NG8.1
+	@25
+	END
+	IF ~~ THEN 
+EXIT	
+
+CHAIN IF~Global("ktnvgui","GLOBAL",2)~THEN KTNVGUI NG9
+	@45
+	END
+	IF ~PartyHasItem("ktzhmao") Global("ktmaomi","GLOBAL",3)~ THEN REPLY @49 GOTO NG11	
+	IF ~~ THEN REPLY @46 GOTO NG10
+	IF ~~ THEN REPLY @20 GOTO NG7	
+	IF ~~ THEN REPLY @21 GOTO NG8	
+
+CHAIN KTNVGUI NG10
+	@47		
+	=@48
+	END
+	IF ~~ THEN 
+EXIT	
+	
+CHAIN KTNVGUI NG11	
+	@50
+	=@51
+	END
+	IF ~~ THEN REPLY @52 GOTO NG11.1 	
+
+CHAIN KTNVGUI NG11.1
+	@53
+	=@54
+	END
+	IF ~~ THEN REPLY @55 GOTO NG11.2 		
+
+CHAIN KTNVGUI NG11.2	
+	@56
+	END
+	IF ~~ THEN
+	DO ~SetGlobal("ktmaomi","GLOBAL",4)
+		SetGlobal("ktnvgui","GLOBAL",1)
+		GiveItemCreate("ktshuda",Player1,1,0,0)
+		TakePartyItemNum("ktzhmao",1)
+		DestroyItem("ktzhmao") 
+		AddExperienceParty(2000)
+		EraseJournalEntry(@10025)		
+		EraseJournalEntry(@10023)		
+		AddJournalEntry(@10026,QUEST_DONE)~
+EXIT	
+	
+CHAIN KTNVGUI NG12
+	@58
+	=@59
+	=@60
+	END
+	IF ~~ THEN	
+	DO ~SetGlobal("ktyouhao","GLOBAL",2)~ 
+EXIT
+	

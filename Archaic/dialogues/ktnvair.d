@@ -1,0 +1,183 @@
+BEGIN KTNVAIR
+
+CHAIN IF~Global("ktjiang","GLOBAL",0) Global("ktnvair","GLOBAL",0)~THEN KTNVAIR KS0
+	@65
+	END
+	IF ~~ THEN
+EXIT
+
+CHAIN IF~!Global("ktjiang","GLOBAL",0) Global("ktnvair","GLOBAL",0)~THEN KTNVAIR AR0
+	@0
+	END
+	IF ~~ THEN REPLY @1 GOTO AR1
+
+CHAIN KTNVAIR AR1
+	@2
+	END
+	IF ~~ THEN REPLY @3 GOTO AR2	
+	IF ~~ THEN REPLY @4 GOTO AR2.1	
+
+CHAIN KTNVAIR AR2	
+	@5
+	END
+	IF ~~ THEN REPLY @7 GOTO AR3	
+
+CHAIN KTNVAIR AR2.1	
+	@6
+	END
+	IF ~~ THEN REPLY @7 GOTO AR3		
+
+CHAIN KTNVAIR AR3		
+	@8
+	=@9
+	END
+	IF ~~ THEN REPLY @10 GOTO AR4
+
+CHAIN KTNVAIR AR4
+	@11
+	== KTJIANG @12
+	== KTNVAIR @13	
+	== KTNVAIR @14	
+	END
+	IF ~~ THEN
+	DO ~SetGlobal("ktnvair","GLOBAL",1)
+		AddJournalEntry(@10034,QUEST)~
+EXIT	
+
+CHAIN IF~Global("ktnvair","GLOBAL",1)~THEN KTNVAIR AR5	
+	@15
+	END
+	IF ~~ THEN REPLY @16 GOTO AR6	
+	IF ~~ THEN REPLY @17 GOTO AR7	
+	IF ~~ THEN REPLY @18 GOTO AR8	
+
+CHAIN KTNVAIR AR8	
+	@19
+	=@20
+	=@21
+	END
+	IF ~~ THEN 
+EXIT	
+
+CHAIN KTNVAIR AR7
+	@22
+	=@23
+	END	
+	IF ~~ THEN 
+EXIT	
+
+CHAIN KTNVAIR AR6	
+	@24
+	END	
+	IF ~~ THEN REPLY @25 GOTO AR6.1 	
+
+CHAIN KTNVAIR AR6.1	
+	@26
+	END	
+	IF ~~ THEN REPLY @27 GOTO AR6.2 	 	
+
+CHAIN KTNVAIR AR6.2		
+	@28
+	=@29
+	END	
+	IF ~~ THEN REPLY @30 GOTO AR6.3 	  
+	IF ~~ THEN REPLY @31 GOTO AR6.3 	
+
+CHAIN KTNVAIR AR6.3	
+	@32
+	=@33
+	END	
+	IF ~~ THEN 	
+	DO ~SetGlobal("ktnvair","GLOBAL",2)
+		AddJournalEntry(@10035,QUEST)~	
+EXIT	
+
+CHAIN IF~OR(2) Global("ktnvair","GLOBAL",2) Global("ktnvair","GLOBAL",3)~THEN KTNVAIR AR9	
+	@15
+	END
+	IF ~~ THEN REPLY @34 GOTO AR10	
+	IF ~~ THEN REPLY @17 GOTO AR7	
+	IF ~~ THEN REPLY @18 GOTO AR8		
+	IF ~Global("ktmaiha","GLOBAL",2) PartyHasItem("ktrose1")~ THEN REPLY @38 GOTO AR11
+	IF ~Global("ktmaiha","GLOBAL",2) PartyHasItem("ktrose2")~ THEN REPLY @39 GOTO AR12
+
+CHAIN KTNVAIR AR10	
+	@35
+	=@36
+	=@37
+	END
+	IF ~~ THEN 
+EXIT	
+
+CHAIN KTNVAIR AR11	
+	@40
+	=@41
+	END
+	IF ~~ THEN REPLY @42 GOTO AR13	 
+
+CHAIN KTNVAIR AR13	
+	@43
+	== KTJIANG @44
+	== KTNVAIR @45
+	== KTJIANG @46
+	== KTNVAIR @47
+	== KTJIANG @48
+	END
+	IF ~~ THEN 
+	DO ~SetGlobal("ktnvair","GLOBAL",4)
+		SetGlobal("ktmaiha","GLOBAL",3)
+		TakePartyItemNum("ktrose1",1)
+		DestroyItem("ktrose1") 
+		AddExperienceParty(4000)
+		EraseJournalEntry(@10034)	
+		EraseJournalEntry(@10035)
+		EraseJournalEntry(@10036)
+		EraseJournalEntry(@10037)
+		AddJournalEntry(@10038,QUEST_DONE)~	
+EXIT
+
+CHAIN KTNVAIR AR12	
+	@51
+	=@49
+	END
+	IF ~~ THEN REPLY @50 GOTO AR14	 
+
+CHAIN KTNVAIR AR14	
+	@43
+	== KTJIANG @64
+	== KTNVAIR @45
+	== KTJIANG @52
+	== KTJIANG @53
+	== KTJIANG @54	
+	== KTNVAIR @55
+	== KTNVAIR @56	
+	== KTJIANG @57
+	== KTNVAIR @58		
+	== KTJIANG @48	
+	END
+	IF ~~ THEN 
+	DO ~SetGlobal("ktnvair","GLOBAL",4)
+		SetGlobal("ktmaiha","GLOBAL",3)
+		AddExperienceParty(4000)
+		EraseJournalEntry(@10034)	
+		EraseJournalEntry(@10035)
+		EraseJournalEntry(@10036)
+		EraseJournalEntry(@10037)
+		AddJournalEntry(@10038,QUEST_DONE)~	
+EXIT
+
+CHAIN IF~Global("ktnvair","GLOBAL",4)~THEN KTNVAIR AR15	
+	@59
+	END
+	IF ~~ THEN REPLY @60 GOTO AR16	
+	IF ~~ THEN REPLY @17 GOTO AR7	
+	IF ~~ THEN REPLY @18 GOTO AR8	
+
+CHAIN KTNVAIR AR16
+	@61
+	=@62
+	=@63
+	END
+	IF ~~ THEN 
+EXIT	
+	

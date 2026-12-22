@@ -1,0 +1,252 @@
+
+COPY ~Archaic/items/ktqiyue.itm~ ~override~
+  SAY NAME1 @0
+  SAY NAME2 @0
+  SAY DESC  @1
+
+COPY ~Archaic/items/ktxueye.itm~ ~override~
+  SAY NAME1 @2
+  SAY NAME2 @2
+  SAY DESC  @3
+
+COPY ~Archaic/ee/ktshouz.itm~ ~override~
+  SAY NAME2 @4
+  SAY DESC  @5
+
+COPY ~Archaic/items/ktding2.itm~ ~override~
+  SAY NAME2 @6
+  SAY DESC  @7
+
+COPY ~Archaic/items/ktqugan.itm~ ~override~
+  SAY NAME1 @8
+  SAY NAME2 @8
+  SAY DESC  @9
+
+COPY ~Archaic/items/ktxuyua.itm~ ~override~
+  SAY NAME1 @10
+  SAY NAME2 @10
+  SAY DESC  @11
+
+COPY ~Archaic/items/ktyumao.itm~ ~override~
+  SAY NAME1 @12
+  SAY NAME2 @12
+  SAY DESC  @13
+
+COPY ~Archaic/items/ktchang.itm~ ~override~
+  SAY NAME2 @14
+  SAY DESC  @15
+
+COPY ~Archaic/items/ktjiupi.itm~ ~override~
+  SAY NAME1 @16
+  SAY NAME2 @16
+  SAY DESC  @17
+
+COPY ~Archaic/ee/ktdunpa.itm~ ~override~
+  SAY NAME2 @18
+  SAY DESC  @19
+
+COPY ~Archaic/items/ktanfen.itm~ ~override~
+  SAY NAME1 @20
+  SAY NAME2 @20
+  SAY DESC  @21
+
+COPY ~Archaic/items/ktanfe1.itm~ ~override~
+  SAY NAME2 @22
+  SAY DESC  @23
+
+COPY ~Archaic/items/ktdongx.itm~ ~override~
+  SAY NAME1 @24
+  SAY NAME2 @24
+  SAY DESC  @25
+
+COPY ~Archaic/items/ktdongy.itm~ ~override~
+  SAY NAME1 @26
+  SAY NAME2 @26
+  SAY DESC  @27
+
+COPY ~Archaic/items/ktjiube.itm~ ~override~
+  SAY NAME1 @28
+  SAY NAME2 @28
+  SAY DESC  @29
+
+COPY ~Archaic/items/ktmaoli.itm~ ~override~
+  SAY NAME1 @30
+  SAY NAME2 @30
+  SAY DESC  @31
+
+COPY ~Archaic/items/ktzhmao.itm~ ~override~
+  SAY NAME1 @32
+  SAY NAME2 @32
+  SAY DESC  @33
+
+COPY ~Archaic/items/ktshuda.itm~ ~override~
+  SAY NAME2 @34
+  SAY DESC  @35
+
+COPY ~Archaic/items/ktshiwu.itm~ ~override~
+  SAY NAME1 @36
+  SAY NAME2 @36
+  SAY DESC  @37
+
+COPY ~Archaic/items/ktjitui.itm~ ~override~
+  SAY NAME1 @38
+  SAY NAME2 @38
+  SAY DESC  @39
+
+COPY ~Archaic/items/ktnupai.itm~ ~override~
+  SAY NAME1 @40
+  SAY NAME2 @40
+  SAY DESC  @41
+
+COPY ~Archaic/items/ktduona.itm~ ~override~
+  SAY NAME1 @42
+  SAY NAME2 @42
+  SAY DESC  @43
+
+COPY ~Archaic/items/kthanba.itm~ ~override~
+  SAY NAME1 @44
+  SAY NAME2 @44
+  SAY DESC  @45
+
+COPY ~Archaic/items/ktjiaoz.itm~ ~override~
+  SAY NAME1 @46
+  SAY NAME2 @46
+  SAY DESC  @47
+
+COPY ~Archaic/items/ktkaoyu.itm~ ~override~
+  SAY NAME1 @48
+  SAY NAME2 @48
+  SAY DESC  @49
+
+COPY ~Archaic/items/ktkyang.itm~ ~override~
+  SAY NAME1 @50
+  SAY NAME2 @50
+  SAY DESC  @51
+
+COPY ~Archaic/items/ktshuji.itm~ ~override~
+  SAY NAME1 @52
+  SAY NAME2 @52
+  SAY DESC  @53
+
+COPY ~Archaic/items/ktypzhi.itm~ ~override~
+  SAY NAME1 @54
+  SAY NAME2 @54
+  SAY DESC  @55
+
+COPY ~Archaic/items/ktypzh1.itm~ ~override~
+  SAY NAME1 @10
+  SAY NAME2 @10
+  SAY DESC  @56
+
+COPY ~Archaic/items/ktdango.itm~ ~override~
+  SAY NAME1 @57
+  SAY NAME2 @57
+  SAY DESC  @58
+
+COPY ~Archaic/items/ktrose1.itm~ ~override~
+  SAY NAME1 @59
+  SAY NAME2 @59
+  SAY DESC  @60
+
+COPY ~Archaic/items/ktrose2.itm~ ~override~
+  SAY NAME1 @61
+  SAY NAME2 @61
+  SAY DESC  @62
+
+COPY ~Archaic/items/ktqifen.itm~ ~override~
+  SAY NAME1 @63
+  SAY NAME2 @63
+  SAY DESC  @64
+
+COPY ~Archaic/items/ktqife1.itm~ ~override~
+  SAY NAME2 @65
+  SAY DESC  @66
+
+COPY ~Archaic/items/ktchanj.itm~ ~override~
+  SAY NAME2 @67
+  SAY DESC  @68
+
+COPY ~Archaic/items/kthuixn.itm~ ~override~
+  SAY NAME1 @69
+  SAY NAME2 @69
+  SAY DESC  @70
+
+COPY ~Archaic/items/kthuix1.itm~ ~override~
+  SAY NAME1 @69
+  SAY NAME2 @69
+  SAY DESC  @71
+
+COPY ~Archaic/items/ktmiyao.itm~ ~override~
+  SAY NAME1 @72
+  SAY NAME2 @72
+  SAY DESC  @73
+
+COPY ~Archaic/items/ktkafei.itm~ ~override~
+  SAY NAME1 @74
+  SAY NAME2 @74
+  SAY DESC  @75
+
+COPY ~Archaic/items/ktkadou.itm~ ~override~
+  SAY NAME1 @76
+  SAY NAME2 @76
+  SAY DESC  @77
+
+COPY ~Archaic/items/ktwudao.itm~ ~override~
+  SAY NAME2 @78
+  SAY DESC  @79
+
+COPY ~Archaic/items/kthalbj.itm~ ~override~
+  SAY NAME2 @80
+  SAY DESC  @81
+
+COPY ~Archaic/items/ktqiyu1.itm~ ~override~
+  SAY NAME1 @82
+  SAY NAME2 @82
+  SAY DESC  @83
+
+COPY ~Archaic/items/ktheart.itm~ ~override~
+  SAY NAME1 @84
+  SAY NAME2 @84
+  SAY DESC  @85
+
+COPY ~Archaic/items/ktsjian.itm~ ~override~
+  SAY NAME1 @86
+  SAY NAME2 @86
+  SAY DESC  @87
+
+COPY ~Archaic/items/ktyofen.itm~ ~override~
+  SAY NAME1 @88
+  SAY NAME2 @88
+  SAY DESC  @89
+
+COPY ~Archaic/items/ktyofe1.itm~ ~override~
+  SAY NAME2 @90
+  SAY DESC  @91
+
+COPY ~Archaic/items/ktpijia.itm~ ~override~
+  SAY NAME2 @92
+  SAY DESC  @93
+
+COPY ~Archaic/items/ktchagg.itm~ ~override~
+  SAY NAME2 @94
+  SAY DESC  @95
+
+COPY ~Archaic/items/ktwudaa.itm~ ~override~
+  SAY NAME2 @96
+  SAY DESC  @97
+
+COPY ~Archaic/items/kthalbb.itm~ ~override~
+  SAY NAME2 @98
+  SAY DESC  @99
+
+COPY ~Archaic/ee/ktshouu.itm~ ~override~
+  SAY NAME2 @100
+  SAY DESC  @101
+
+COPY ~Archaic/items/ktdingc.itm~ ~override~
+  SAY NAME2 @102
+  SAY DESC  @103
+
+COPY ~Archaic/items/ktdingg.itm~ ~override~
+  SAY NAME2 @104
+  SAY DESC  @105

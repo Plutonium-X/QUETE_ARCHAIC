@@ -1,0 +1,18 @@
+IF
+True()
+THEN
+RESPONSE #100
+CutSceneId(Player1)
+Wait(1)
+DisplayStringHead("ktjifus",@116)
+Wait(2)
+PlaySound("EFF_M23C")
+CreateVisualEffectObject("SPROTECT","ktjifus")
+ForceSpell("ktmandy",CUTSCENE_POWERWORD_KILL)
+CreateVisualEffectObject("SPFIREPI","ktmandy") 
+Wait(4)
+SetGlobal("ktshajie","GLOBAL",1)
+ChangeEnemyAlly("ktjifus",ENEMY)
+MultiPlayerSync()
+EndCutSceneMode()
+END      

@@ -1,0 +1,128 @@
+BEGIN KTWEIS1
+
+CHAIN IF~Global("ktduizhang","GLOBAL",0)~THEN KTWEIS1 CP1
+	@0
+	END	
+	IF ~~ THEN REPLY @1 GOTO CP2
+
+CHAIN KTWEIS1 CP2	
+	@2
+	END	
+	IF ~~ THEN REPLY @3 GOTO CP3
+	IF ~~ THEN REPLY @4 GOTO CP3	
+
+CHAIN KTWEIS1 CP3	
+	@5
+	=@6
+	END	
+	IF ~~ THEN REPLY @7 GOTO CP4	
+
+CHAIN KTWEIS1 CP4
+	@8
+	=@9
+	=@10
+	END	
+	IF ~~ THEN REPLY @11 GOTO CP5	
+
+CHAIN KTWEIS1 CP5
+	@12
+	=@13
+	=@14
+	END	
+	IF ~~ THEN REPLY @15 GOTO CP6	
+
+CHAIN KTWEIS1 CP6	
+	@16
+	=@17
+	END	
+	IF ~~ THEN REPLY @18 GOTO CP7	
+
+CHAIN KTWEIS1 CP7	
+	@19
+	=@20
+	END	
+	IF ~~ THEN REPLY @21 GOTO CP8	
+
+CHAIN KTWEIS1 CP8	
+	@22
+	END	
+	IF ~~ THEN 
+	DO ~SetGlobal("ktduizhang","GLOBAL",1)
+		AddJournalEntry(@10040,QUEST)~
+EXIT	
+
+CHAIN IF~Global("ktduizhang","GLOBAL",1)~THEN KTWEIS1 CP9	
+	@23
+	END	
+	IF ~~ THEN REPLY @24 GOTO CP10	 	
+	IF ~~ THEN REPLY @30 GOTO CP11	
+	IF ~NumItemsPartyGT("SCRL98",2)~ THEN REPLY @36 GOTO CP12	
+
+CHAIN KTWEIS1 CP10	
+	@25
+	=@26
+	END	
+	IF ~~ THEN REPLY @27 GOTO CP10.1	 	
+
+CHAIN KTWEIS1 CP10.1	
+	@28
+	=@29
+	END	
+	IF ~~ THEN 
+EXIT	
+
+CHAIN KTWEIS1 CP11	
+	@31
+	=@32
+	END	
+	IF ~~ THEN REPLY @33 GOTO CP11.1		
+	IF ~~ THEN REPLY @34 GOTO CP11.1	
+
+CHAIN KTWEIS1 CP11.1	
+	@35
+	END	
+	IF ~~ THEN 
+EXIT	
+
+CHAIN KTWEIS1 CP12	
+	@37
+	=@38
+	=@39
+	END	
+	IF ~~ THEN REPLY @40 GOTO CP12.1		
+
+CHAIN KTWEIS1 CP12.1		
+	@41
+	=@42
+	END	
+	IF ~~ THEN 	
+	DO ~SetGlobal("ktduizhang","GLOBAL",2)
+		TakePartyItemNum("SCRL98",3)
+		DestroyItem("SCRL98")		
+		DestroyItem("SCRL98")		
+		DestroyItem("SCRL98") 	
+		GiveItemCreate("ktchanj",Player1,1,0,0)
+		EraseJournalEntry(@10040)
+		AddJournalEntry(@10041,QUEST_DONE)
+		AddExperienceParty(3000)~
+EXIT	
+
+CHAIN IF~Global("ktduizhang","GLOBAL",2)~THEN KTWEIS1 CP9	
+	@23
+	END	
+	IF ~~ THEN REPLY @24 GOTO CP10	 	
+	IF ~~ THEN REPLY @30 GOTO CP11		
+	IF ~~ THEN REPLY @43 GOTO CP13	
+
+CHAIN KTWEIS1 CP13	
+	@44
+	=@45
+	END	
+	IF ~~ THEN REPLY @46 GOTO CP13.1	  	
+
+CHAIN KTWEIS1 CP13.1	
+	@47
+	=@48
+	END	
+	IF ~~ THEN 
+EXIT	

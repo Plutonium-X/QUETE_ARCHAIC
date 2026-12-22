@@ -1,0 +1,34 @@
+IF
+Global("ktarea01","KETE01",1)
+Global("ktrenwu","GLOBAL",0)
+See([PC])
+THEN
+RESPONSE #100
+SetGlobal("ktarea01","KETE01",2)
+StartDialogueNoSet(Player1)
+Continue()
+END
+
+IF
+Global("ktrenwu","GLOBAL",2)
+Global("ktarea03","AR0807",1)
+See([PC])
+THEN
+RESPONSE #100
+SetGlobal("ktarea03","AR0807",2)
+StartDialogueNoSet(Player1)
+Continue()
+END
+
+
+IF
+Global("ktmandy","GLOBAL",10)
+Global("ktrenwu","GLOBAL",22)
+See([PC])
+THEN
+RESPONSE #100
+SetGlobal("ktrenwu","GLOBAL",23)
+StartDialogueNoSet(Player1)
+Continue()
+END
+
